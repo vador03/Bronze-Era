@@ -11080,9 +11080,10 @@ countries = {
 		culture = hittite
 		religion = hittite
 		country_rank = rank_county
-		own_control_core = {
-			ayasuluk  cesme     manisa    smyrna    tire      urla
-		}
+	own_control_core = {
+		ayasuluk  cesme     manisa    menemen   smyrna    tire
+		urla
+	}
 		include = "bronze_palatial_kingdom"
 		government = {
 			ruler = random

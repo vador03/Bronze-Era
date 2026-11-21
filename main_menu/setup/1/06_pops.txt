@@ -8842,62 +8842,192 @@ bear_island = {
 jan_mayen = {
 }
 gardr = {
-	define_pop = {	type = nobles	size = 0.010	culture = nordic	religion = nordic_pagan }
-	define_pop = {	type = clergy	size = 0.010	culture = nordic	religion = nordic_pagan }
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = nobles
+		size = 0.01
+		culture = saqqaq
+		religion = nordic_pagan
+	}
+	define_pop = {
+		type = clergy
+		size = 0.01
+		culture = saqqaq
+		religion = nordic_pagan
+	}
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 brattahlid = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 dyrnes = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 hvalsey = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 einarsfjord = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 vatnahverfi = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 herjolfsnes = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 petursvik = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 lundey = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 altafjord = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 ketilsfjord = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 siglufjord = {
-	define_pop = {	type = peasants	size = 1.000	culture = nordic	religion = nordic_pagan }
+	define_pop = {
+		type = peasants
+		size = 1
+		culture = saqqaq
+		religion = nordic_pagan
+	}
 }
 eggers_o = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 arsuk = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 gronnedal = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 ivituut = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 sandnes = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 lysufjord = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 godthab = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 kapisillit = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 anavik = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 kangeq = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 eiriksfjord = {
 }
@@ -151708,12 +151838,36 @@ pangnirtung = {
 iglunga = {
 }
 iqaluit = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 kimmirut = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 amadjuak = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 kinngait = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 baffin_island = {
 }
@@ -151803,8 +151957,20 @@ kausseskait = {
 	define_pop = {	type = tribesmen	size = 0.010	culture = saqqaq	religion = saqqaq_rites }
 }
 tupirvialuit = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 koroc = {
+	define_pop = {
+		type = peasants
+		size = 0
+		culture = saqqaq
+		religion = a_fat_roog_religion
+	}
 }
 quebec_torngats = {
 }
@@ -151814,7 +151980,12 @@ nunainguk = {
 	define_pop = {	type = tribesmen	size = 0.010	culture = saqqaq	religion = saqqaq_rites }
 }
 navchak = {
-	define_pop = {	type = tribesmen	size = 0.010	culture = saqqaq	religion = saqqaq_rites }
+	define_pop = {
+		type = tribesmen
+		size = 0.01
+		culture = Saqqaq_culture
+		religion = saqqaq_rites
+	}
 }
 kingmirtok = {
 	define_pop = {	type = tribesmen	size = 0.010	culture = saqqaq	religion = saqqaq_rites }

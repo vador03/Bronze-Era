@@ -1,2 +1,10 @@
 # Location Painter culture definitions have been moved into the grouped 01_bronze_* culture files.
 # Keep this file as an empty compatibility anchor for the painter workflow.
+
+Saqqaq_culture = {
+	culture_groups = { artic_bronze_group }
+	language = Saqqaq
+	color = rgb { 52 92 213 }
+	opinions = {
+	}
+}

@@ -90,7 +90,8 @@ oceanian_bronze_group = {
 danubian_bronze_group = {
 }
 
-
+artic_bronze_group = {
+}
 
 central_european_bronze_group = {
 }

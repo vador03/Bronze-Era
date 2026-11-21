@@ -113,11 +113,9 @@ araucanian = {
 
 saqqaq = {
 	language = american_bronze_language
-	color = rgb { 162 101 73 }
-	tags = { native_american_tag north_american_gfx american_gfx }
-	opinions = {
-	}
-	culture_groups = {
-		american_bronze_group
-	}
+	color = rgb
+	tags = { american_gfx native_american_tag north_american_gfx }
+		opinions = {
+		}
+	culture_groups = { artic_bronze_group }
 }
