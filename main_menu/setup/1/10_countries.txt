@@ -4326,15 +4326,17 @@ countries = {
 			ruler = random
 		}
 
-		own_control_core = {
-			arezzo berceto bologna bracciano canossa casalmaggiore cesena chiusi
-			corneto cortona faenza ficarolo florence fosdinovo frassinoro goito
-			grosseto guastalla imola livorno lucca mangona mantova marsciano
-			massa massamar medicina mirandola modena modigliana montalcino nonantola
-			orte orvietano ostiglia parma pescia piombino pisa pistoia
-			pitigliano poggibonsi pontedera prato ravenna reggioem sanlorenzo sansepolcro
-			siena todi vergato viterbo volterra
-		}
+	own_control_core = {
+		arezzo         berceto        bologna        bracciano      canossa        casalmaggiore
+		cesena         chiusi         civitavecchia  corneto        cortona        faenza
+		florence       fosdinovo      frassinoro     goito          grosseto       guastalla
+		imola          livorno        lucca          mangona        mantova        marsciano
+		massa          massamar       medicina       mirandola      modena         modigliana
+		montalcino     nonantola      orte           orvietano      parma          pescia
+		piombino       pisa           pistoia        pitigliano     poggibonsi     pontedera
+		prato          ravenna        reggioem       sanlorenzo     sansepolcro    siena
+		vergato        viterbo        volterra
+	}
 		accepted_cultures = { proto_villanovan terramare }
 		tolerated_cultures = { apennine rinaldone latial }
 		discovered_regions = {
@@ -4356,9 +4358,9 @@ countries = {
 			ruler = random
 		}
 
-		own_control_core = {
-			narni sabina
-		}
+	own_control_core = {
+		narni   sabina  todi
+	}
 		accepted_cultures = { apennine latial }
 		tolerated_cultures = {  }
 		discovered_regions = {
@@ -4726,9 +4728,9 @@ countries = {
 			ruler = random
 		}
 
-		own_control_core = {
-			pazin pola rovinj
-		}
+	own_control_core = {
+		pazin   pola    rijeka  rovinj
+	}
 		accepted_cultures = { castellieri }
 		tolerated_cultures = {  }
 		discovered_regions = {
@@ -39688,6 +39690,26 @@ VC001 = {
 		}
 		discovered_regions = {
 			ural_region
+		}
+	}
+
+	FRATT = {
+		culture = proto_villanovan
+		religion = italic_pagan
+		country_rank = rank_county
+		own_control_core = {
+			ficarolo  ostiglia
+		}
+		capital = ficarolo
+		include = "Bronze"
+		government = {
+			ruler = random
+		}
+		accepted_cultures = {
+			etruscan
+		}
+		discovered_regions = {
+			italy_region
 		}
 	}
 }
