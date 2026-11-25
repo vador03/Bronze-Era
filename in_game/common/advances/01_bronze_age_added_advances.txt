@@ -47,7 +47,14 @@ ba_amber_exchange_advance = {
 	age = age_1_traditions
 	icon = ritual_sites_advance
 	requires = long_distance_trade_advance
-	potential = { OR = { original_capital ?= { region = region:baltic_region } original_capital ?= { region = region:north_german_region } original_capital ?= { region = region:south_german_region } original_capital ?= { region = region:carpathia_region } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:baltic_region }
+			original_capital ?= { region = region:north_german_region }
+			original_capital ?= { region = region:south_german_region }
+			original_capital ?= { region = region:carpathia_region }
+		}
+	}
 	allow = { has_embraced_institution = institution:bronze_routes }
 	global_merchant_capacity_modifier = 0.05
 }
@@ -118,7 +125,14 @@ ba_piece_mould_casting_advance = {
 	age = age_1_traditions
 	icon = bronze_foundry_advance
 	requires = bronze_foundry_advance
-	potential = { OR = { original_capital ?= { region = region:north_china_region } original_capital ?= { region = region:east_china_region } original_capital ?= { region = region:south_china_region } original_capital ?= { region = region:west_china_region } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:north_china_region }
+			original_capital ?= { region = region:east_china_region }
+			original_capital ?= { region = region:south_china_region }
+			original_capital ?= { region = region:west_china_region }
+		}
+	}
 	global_bronze_age_bronze_output_modifier = 0.10
 }
 
