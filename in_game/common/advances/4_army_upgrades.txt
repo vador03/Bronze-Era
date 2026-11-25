@@ -62,6 +62,7 @@ military_record_keeping_advance = {
 }
 
 standardized_rations_advance = {
+	unlock_building = ba_military_supply_depot
 	age = age_1_traditions
 
 	requires = military_record_keeping_advance

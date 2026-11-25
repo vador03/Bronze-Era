@@ -64,6 +64,7 @@ ba_regional_sanctuaries_advance = {
 }
 
 ba_hero_cults_advance = {
+	unlock_building = ba_hero_shrine
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_regional_sanctuaries_advance
@@ -114,6 +115,7 @@ ba_naval_ramming_advance = {
 }
 
 ba_early_biremes_advance = {
+	unlock_building = ba_bireme_yard
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_naval_ramming_advance
@@ -130,6 +132,7 @@ ba_early_biremes_advance = {
 }
 
 ba_maritime_warehouses_advance = {
+	unlock_building = ba_maritime_warehouse
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = commercial_districts
@@ -138,6 +141,7 @@ ba_maritime_warehouses_advance = {
 }
 
 ba_tyrian_purple_advance = {
+	unlock_building = ba_purple_workshop
 	age = age_2_renaissance
 	icon = private_commerce
 	requires = private_commerce
@@ -175,6 +179,8 @@ ba_iron_masonry_tools_advance = {
 }
 
 ba_mounted_archery_advance = {
+	unlock_building = ba_mounted_archery_camp
+	unlock_building = ba_nomadic_horse_camp
 	age = age_2_renaissance
 	icon = unlock_iron_horsemen_advance
 	requires = unlock_iron_horsemen_advance
@@ -189,6 +195,7 @@ ba_mounted_archery_advance = {
 }
 
 ba_siege_rams_advance = {
+	unlock_building = ba_siege_train_yard
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_siege_ladders_advance

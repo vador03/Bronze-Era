@@ -1,0 +1,143 @@
+# Buildings from Bronze_Age_Batiments_Codex.xlsx (Iron).
+# Prices are monetary; build times are converted from months to 30-day months.
+
+ba_mounted_archery_camp = {
+	is_foreign = no
+	max_levels = 1
+	price = 35
+	build_time = 270
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	rural_settlement = yes
+	town = yes
+	country_potential = { OR = { primary_culture = culture:scythian primary_culture = culture:saka primary_culture = culture:cimmerian } }
+	allow = {
+		NOT = { has_building = building_type:ba_nomadic_horse_camp }
+		scope:actor = { total_building_levels_including_construction:ba_mounted_archery_camp < { value = 3 subtract = total_building_levels_including_construction:ba_nomadic_horse_camp } }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_mounted_archery_camp_maintenance = {
+			weaponry = 0.20
+			cloth = 0.10
+			leather = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_manpower = 0.005
+	}
+}
+
+ba_siege_train_yard = {
+	is_foreign = no
+	max_levels = 1
+	price = 55
+	build_time = 360
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_siege_train_yard < 2 }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_siege_train_yard_maintenance = {
+			lumber = 0.30
+			tools = 0.15
+			leather = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_supply_limit_modifier = 0.05
+	}
+}
+
+ba_bireme_yard = {
+	is_foreign = no
+	max_levels = 1
+	price = 65
+	build_time = 360
+	pop_type = laborers
+	category = naval_category
+	employment_size = stockade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	allow = {
+		has_building = building_type:bronze_dock
+		scope:actor = { total_building_levels_including_construction:ba_bireme_yard < 3 }
+	}
+	construction_demand = port_building_construction
+	unique_production_methods = {
+		ba_bireme_yard_maintenance = {
+			naval_supplies = 0.25
+			lumber = 0.30
+			tar = 0.10
+			cloth = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_repair_speed = 0.03
+		can_build_ships_in_this_location = yes
+	}
+}
+
+ba_maritime_warehouse = {
+	is_foreign = no
+	max_levels = 2
+	price = 25
+	build_time = 180
+	pop_type = burghers
+	category = trade_category
+	employment_size = foreign_trade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	construction_demand = trade_district_construction
+	unique_production_methods = {
+		ba_maritime_warehouse_maintenance = {
+			lumber = 0.10
+			pottery = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_merchant_capacity = 0.10
+	}
+}
+
+ba_hero_shrine = {
+	is_foreign = no
+	max_levels = 1
+	price = 25
+	build_time = 180
+	pop_type = clergy
+	category = religious_category
+	employment_size = religious_building_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	allow = {
+		NOT = { has_building = building_type:local_shrine }
+		scope:actor = { total_building_levels_including_construction:ba_hero_shrine < 3 }
+	}
+	construction_demand = religious_building_construction
+	unique_production_methods = {
+		ba_hero_shrine_maintenance = {
+			pottery = 0.10
+			cloth = 0.05
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		monthly_prestige = 0.0041667
+	}
+}

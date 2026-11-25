@@ -1,0 +1,644 @@
+# Buildings from Bronze_Age_Batiments_Codex.xlsx (Archaic).
+# Prices are monetary; build times are converted from months to 30-day months.
+
+ba_agora = {
+	is_foreign = no
+	max_levels = 1
+	price = 50
+	build_time = 360
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	country_potential = { culture = { has_culture_group = culture_group:aegean_bronze_group } }
+	allow = {
+		NOT = { has_building = building_type:ba_forum }
+		NOT = { has_building = building_type:ba_public_square }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_agora_maintenance = {
+			stone = 0.10
+			tools = 0.05
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+}
+
+ba_forum = {
+	is_foreign = no
+	max_levels = 1
+	price = 50
+	build_time = 360
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	country_potential = { OR = { primary_culture = culture:latin } }
+	allow = {
+		NOT = { has_building = building_type:ba_agora }
+		NOT = { has_building = building_type:ba_public_square }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_forum_maintenance = {
+			stone = 0.10
+			tools = 0.05
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+}
+
+ba_council_house = {
+	is_foreign = no
+	max_levels = 1
+	price = 65
+	build_time = 360
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_capital = yes }
+	country_potential = { has_reform = government_reform:ba_republican_institutions_reform }
+	allow = {
+		NOT = { has_building = building_type:ba_prytaneion }
+		scope:actor = { total_building_levels_including_construction:ba_council_house < 1 }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_council_house_maintenance = {
+			bronze_age_tablets = 0.10
+			cloth = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+}
+
+ba_prytaneion = {
+	is_foreign = no
+	max_levels = 1
+	price = 45
+	build_time = 270
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_capital = yes }
+	country_potential = { culture = { has_culture_group = culture_group:aegean_bronze_group } }
+	allow = {
+		NOT = { has_building = building_type:ba_council_house }
+		scope:actor = { total_building_levels_including_construction:ba_prytaneion < 1 }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_prytaneion_maintenance = {
+			pottery = 0.10
+			cloth = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		monthly_prestige = 0.0041667
+	}
+}
+
+ba_mint = {
+	is_foreign = no
+	max_levels = 1
+	price = 80
+	build_time = 450
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_mint < 2 }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_mint_maintenance = {
+			tools = 0.15
+			charcoal = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_trades_per_burgher = 0.05
+	}
+}
+
+ba_civic_archive = {
+	is_foreign = no
+	max_levels = 1
+	price = 40
+	build_time = 270
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		NOT = { has_building = building_type:palace_registry }
+		scope:actor = { total_building_levels_including_construction:ba_civic_archive < 3 }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_civic_archive_maintenance = {
+			bronze_age_tablets = 0.15
+			leather = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_monthly_literacy = 0.03
+	}
+}
+
+ba_civic_armoury = {
+	is_foreign = no
+	max_levels = 1
+	price = 65
+	build_time = 360
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_civic_armoury < 4 }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_civic_armoury_maintenance = {
+			weaponry = 0.35
+			cloth = 0.15
+			leather = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_manpower = 0.01
+	}
+}
+
+ba_phalanx_training_ground = {
+	is_foreign = no
+	max_levels = 1
+	price = 55
+	build_time = 270
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		has_building = building_type:ba_civic_armoury
+		scope:actor = { total_building_levels_including_construction:ba_phalanx_training_ground < 2 }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_phalanx_training_ground_maintenance = {
+			weaponry = 0.20
+			cloth = 0.10
+			wild_game = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_levy_size_modifier = 0.05
+	}
+}
+
+ba_cavalry_school = {
+	is_foreign = no
+	max_levels = 1
+	price = 60
+	build_time = 360
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_cavalry_school < 3 }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_cavalry_school_maintenance = {
+			weaponry = 0.20
+			leather = 0.20
+			cloth = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_levy_size_modifier = 0.05
+	}
+}
+
+ba_mercenary_quarters = {
+	is_foreign = no
+	max_levels = 1
+	price = 45
+	build_time = 270
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_mercenary_quarters < 2 }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_mercenary_quarters_maintenance = {
+			weaponry = 0.15
+			cloth = 0.10
+			wild_game = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_mercenaries_modifier = 0.05
+	}
+}
+
+ba_military_supply_depot = {
+	is_foreign = no
+	max_levels = 1
+	price = 35
+	build_time = 180
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_military_supply_depot < 4 }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_military_supply_depot_maintenance = {
+			pottery = 0.15
+			lumber = 0.10
+			wild_game = 0.20
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_supply_limit_modifier = 0.05
+	}
+}
+
+ba_naval_dockyard = {
+	is_foreign = no
+	max_levels = 1
+	price = 100
+	build_time = 540
+	pop_type = laborers
+	category = naval_category
+	employment_size = stockade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	allow = {
+		has_building = building_type:bronze_dock
+		scope:actor = { total_building_levels_including_construction:ba_naval_dockyard < 3 }
+	}
+	construction_demand = port_building_construction
+	unique_production_methods = {
+		ba_naval_dockyard_maintenance = {
+			naval_supplies = 0.40
+			lumber = 0.40
+			tar = 0.20
+			cloth = 0.20
+			tools = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_sailors = 0.02
+		local_repair_speed = 0.05
+		can_build_ships_in_this_location = yes
+	}
+}
+
+ba_marine_barracks = {
+	is_foreign = no
+	max_levels = 1
+	price = 55
+	build_time = 270
+	pop_type = laborers
+	category = naval_category
+	employment_size = stockade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	allow = {
+		has_building = building_type:ba_naval_dockyard
+		scope:actor = { total_building_levels_including_construction:ba_marine_barracks < 2 }
+	}
+	construction_demand = port_building_construction
+	unique_production_methods = {
+		ba_marine_barracks_maintenance = {
+			weaponry = 0.20
+			cloth = 0.15
+			wild_game = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_manpower = 0.005
+	}
+}
+
+ba_emporion = {
+	is_foreign = yes
+	need_good_relation = yes
+	stronger_power_projection = no
+	pop_size_created = foreign_trade_employment
+	max_levels = 1
+	price = 65
+	build_time = 360
+	pop_type = burghers
+	category = trade_category
+	employment_size = foreign_trade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	allow = {
+		NOT = { has_building = building_type:trade_district }
+		scope:actor = { total_building_levels_including_construction:ba_emporion < 4 }
+		market = { in_trade_range_of = scope:actor }
+	}
+	construction_demand = trade_district_construction
+	unique_production_methods = {
+		ba_emporion_maintenance = {
+			lumber = 0.20
+			pottery = 0.15
+			leather = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		merchant_capacity_from_building = 0.15
+		building_owner_maritime_presence = 0.05
+	}
+}
+
+ba_colonial_station = {
+	is_foreign = no
+	max_levels = 1
+	price = 45
+	build_time = 270
+	pop_type = burghers
+	category = colonial_category
+	employment_size = foreign_trade_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_colonial_station < 4 }
+	}
+	construction_demand = colony_construction
+	unique_production_methods = {
+		ba_colonial_station_maintenance = {
+			naval_supplies = 0.15
+			lumber = 0.20
+			pottery = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_maritime_presence = 0.05
+	}
+}
+
+ba_writing_school = {
+	is_foreign = no
+	max_levels = 1
+	price = 35
+	build_time = 270
+	pop_type = burghers
+	category = cultural_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	construction_demand = cultural_building_construction
+	unique_production_methods = {
+		ba_writing_school_maintenance = {
+			bronze_age_tablets = 0.15
+			leather = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_monthly_literacy = 0.03
+	}
+}
+
+ba_monumental_temple = {
+	is_foreign = no
+	max_levels = 1
+	price = 110
+	build_time = 720
+	pop_type = clergy
+	category = religious_category
+	employment_size = religious_building_employment
+	city = yes
+	megalopolis = yes
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_monumental_temple < 3 }
+	}
+	construction_demand = religious_building_construction
+	unique_production_methods = {
+		ba_monumental_temple_maintenance = {
+			stone = 0.15
+			cloth = 0.15
+			pottery = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		monthly_prestige = 0.0041667
+		local_clergy_estate_power = 0.05
+	}
+}
+
+ba_public_fountain = {
+	is_foreign = no
+	max_levels = 1
+	price = 40
+	build_time = 270
+	pop_type = laborers
+	category = infrastructure_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_public_fountain_maintenance = {
+			stone = 0.10
+			tools = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_disease_resistance = 0.03
+	}
+}
+
+ba_urban_drainage = {
+	is_foreign = no
+	max_levels = 1
+	price = 60
+	build_time = 360
+	pop_type = laborers
+	category = infrastructure_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_urban_drainage_maintenance = {
+			stone = 0.15
+			tools = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_disease_resistance = 0.05
+	}
+}
+
+ba_purple_workshop = {
+	is_foreign = no
+	max_levels = 2
+	price = 45
+	build_time = 270
+	pop_type = laborers
+	category = consumer_goods_category
+	employment_size = construction_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	location_potential = { is_port = yes }
+	country_potential = { OR = { primary_culture = culture:phoenician primary_culture = culture:phoenician_punic } }
+	construction_demand = workshop_construction
+	unique_production_methods = {
+		ba_purple_workshop_maintenance = {
+			pottery = 0.10
+			tools = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_dyes_output_modifier = 0.05
+	}
+}
+
+ba_sacred_games = {
+	is_foreign = no
+	max_levels = 1
+	price = 60
+	build_time = 360
+	pop_type = burghers
+	category = cultural_category
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	country_potential = { culture = { has_culture_group = culture_group:aegean_bronze_group } }
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_sacred_games < 1 }
+	}
+	construction_demand = cultural_building_construction
+	unique_production_methods = {
+		ba_sacred_games_maintenance = {
+			cloth = 0.10
+			pottery = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		monthly_prestige = 0.0041667
+	}
+}
+
+ba_royal_road_station = {
+	is_foreign = no
+	max_levels = 1
+	price = 40
+	build_time = 270
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	country_potential = { OR = { primary_culture = culture:persian primary_culture = culture:mede } }
+	allow = {
+		scope:actor = { total_building_levels_including_construction:ba_royal_road_station < 5 }
+	}
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_royal_road_station_maintenance = {
+			leather = 0.10
+			cloth = 0.10
+			pottery = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_monthly_control = 0.0005
+	}
+}
+
+ba_nomadic_horse_camp = {
+	is_foreign = no
+	max_levels = 1
+	price = 35
+	build_time = 180
+	pop_type = soldiers
+	category = military_category
+	employment_size = stockade_employment
+	rural_settlement = yes
+	country_potential = { OR = { primary_culture = culture:scythian primary_culture = culture:saka primary_culture = culture:cimmerian } }
+	allow = {
+		NOT = { has_building = building_type:ba_mounted_archery_camp }
+		scope:actor = { total_building_levels_including_construction:ba_nomadic_horse_camp < { value = 3 subtract = total_building_levels_including_construction:ba_mounted_archery_camp } }
+	}
+	construction_demand = early_soldier_building_construction
+	unique_production_methods = {
+		ba_nomadic_horse_camp_maintenance = {
+			leather = 0.15
+			weaponry = 0.15
+			cloth = 0.10
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_manpower = 0.005
+	}
+}

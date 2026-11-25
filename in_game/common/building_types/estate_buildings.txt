@@ -488,6 +488,7 @@ nobled_sponsored_temple = {
 # }
 
 local_shrine = {
+	allow = { NOT = { has_building = building_type:ba_hero_shrine } }
 	is_foreign = no
 	max_levels = estate_building_single_level
 	pop_type = clergy

@@ -15,6 +15,7 @@ trade_district = {
 	megalopolis = yes
 
 	allow = {
+		NOT = { has_building = building_type:ba_emporion }
 		market = { in_trade_range_of = scope:actor }
 	}
 	

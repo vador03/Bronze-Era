@@ -1,0 +1,116 @@
+# Cultural advances from Bronze_Age_Advances_Culturelles.xlsx (Archaic).
+
+ba_cultural_etruscan_bucchero_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_pottery_kilns_advance
+	potential = { culture = culture:etruscan }
+	global_pottery_output_modifier = 0.05
+}
+
+ba_cultural_latin_sacred_leagues_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:latin }
+	diplomatic_reputation = 0.1
+}
+
+ba_cultural_samnite_transhumance_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = animal_husbandry_advance
+	potential = { culture = culture:samnite }
+	global_livestock_output_modifier = 0.05
+}
+
+ba_cultural_ionian_natural_inquiry_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_literary_education_advance
+	potential = { culture = culture:ionian }
+	allow = { has_embraced_institution = institution:phoenician_alphabet }
+	research_speed_modifier = 0.03
+}
+
+ba_cultural_punic_cisterns_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = settlements_advance
+	potential = { culture = culture:phoenician_punic }
+	global_monthly_development = 0.0003
+}
+
+ba_cultural_persian_royal_couriers_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = road_station_system_advance
+	potential = { culture = culture:persian }
+	global_max_control = 0.05
+}
+
+ba_cultural_babylonian_eclipse_records_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = astronomical_observations_advance
+	potential = { culture = culture:babylonian }
+	research_speed_modifier = 0.03
+}
+
+ba_cultural_sabaean_sluices_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = agriculture_advance
+	potential = { culture = culture:sabaean }
+	global_wheat_output_modifier = 0.05
+	global_millet_output_modifier = 0.05
+	global_rice_output_modifier = 0.05
+}
+
+ba_cultural_scythian_horse_gear_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = war_horse_training_advance
+	potential = { OR = { culture = culture:scythian culture = culture:saka } }
+	army_light_cavalry_maintenance_cost_modifier = -0.05
+}
+
+ba_cultural_zhou_ritual_bells_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:zhou }
+	monthly_prestige = 0.0041667
+}
+
+ba_cultural_nok_terracotta_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:nok }
+	monthly_prestige = 0.0041667
+}
+
+ba_cultural_chorrera_whistling_vessels_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_pottery_kilns_advance
+	potential = { culture = culture:chorrera }
+	global_pottery_output_modifier = 0.05
+}
+
+ba_cultural_este_bronze_situlae_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = workforce_specialization_advance
+	potential = { culture = culture:este }
+	global_jewelry_output_modifier = 0.05
+}
+
+ba_cultural_scythian_animal_art_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = aristocratic_burial_advance
+	potential = { OR = { culture = culture:scythian culture = culture:saka } }
+	monthly_prestige = 0.0041667
+}

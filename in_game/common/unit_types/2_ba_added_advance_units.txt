@@ -2,6 +2,7 @@
 # Naval cannons represent abstract firepower, not gunpowder artillery.
 
 n_ba_bireme = {
+	location_trigger = { has_building = building_type:ba_bireme_yard }
 	category = navy_galley
 	use_ship_names = yes
 	buildable = yes
@@ -19,6 +20,7 @@ n_ba_bireme = {
 }
 
 a_ba_mounted_archers = {
+	location_trigger = { OR = { has_building = building_type:ba_mounted_archery_camp has_building = building_type:ba_nomadic_horse_camp } }
 	category = army_light_cavalry
 	buildable = yes
 	max_strength = 0.4
@@ -37,6 +39,7 @@ a_ba_mounted_archers = {
 }
 
 a_ba_hoplites = {
+	location_trigger = { has_building = building_type:ba_civic_armoury }
 	category = army_heavy_infantry
 	buildable = yes
 	max_strength = 1.5
@@ -53,6 +56,7 @@ a_ba_hoplites = {
 }
 
 n_ba_trireme = {
+	location_trigger = { has_building = building_type:ba_naval_dockyard }
 	category = navy_galley
 	use_ship_names = yes
 	buildable = yes

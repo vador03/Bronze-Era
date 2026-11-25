@@ -20,6 +20,7 @@ unlock_swordsmen_advance = {
 }
 
 unlock_iron_horsemen_advance = {
+	unlock_building = ba_cavalry_school
 	age = age_2_renaissance
 
 	unlock_unit = a_iron_horsemen

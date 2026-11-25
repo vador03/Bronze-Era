@@ -26,6 +26,7 @@ ba_regional_sanctuary = {
 }
 
 ba_public_square = {
+	allow = { NOT = { has_building = building_type:ba_agora } NOT = { has_building = building_type:ba_forum } }
 	is_foreign = no
 	max_levels = 1
 	pop_type = burghers

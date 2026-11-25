@@ -142,6 +142,7 @@ INJECT_OR_CREATE:portable_writing = {
 }
 
 INJECT_OR_CREATE:road_station_system_advance = {
+	unlock_building = ba_royal_road_station
 	age = age_2_renaissance
 	
 	unlock_road_type = station_system

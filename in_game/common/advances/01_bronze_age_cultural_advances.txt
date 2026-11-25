@@ -1,0 +1,109 @@
+# Cultural advances from Bronze_Age_Advances_Culturelles.xlsx (Bronze).
+
+ba_cultural_nile_basin_irrigation_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = agriculture_advance
+	potential = { OR = { culture = culture:egyptian culture = culture:upper_egyptian culture = culture:lower_egyptian } }
+	global_wheat_output_modifier = 0.05
+	global_millet_output_modifier = 0.05
+	global_rice_output_modifier = 0.05
+}
+
+ba_cultural_medjay_tracking_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = organized_units_advance
+	potential = { culture = culture:medjay }
+	land_unit_attrition = -0.05
+}
+
+ba_cultural_kassite_horse_lore_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = horse_domestication_advance
+	potential = { culture = culture:kassite }
+	global_horses_output_modifier = 0.05
+}
+
+ba_cultural_ugaritic_ivory_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = workforce_specialization_advance
+	potential = { culture = culture:ugaritic }
+	allow = { has_embraced_institution = institution:bronze_routes }
+	global_jewelry_output_modifier = 0.05
+}
+
+ba_cultural_nordic_lurs_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = ritual_sites_advance
+	potential = { OR = { culture = culture:nordic culture = culture:jutlandic } }
+	clergy_estate_satisfaction_recovery = 0.002
+}
+
+ba_cultural_castellieri_enclosures_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = hill_forts_advance
+	potential = { culture = culture:castellieri }
+	global_defensive = 0.05
+}
+
+ba_cultural_terramare_waterworks_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = settlements_advance
+	potential = { culture = culture:terramare }
+	global_rural_build_buildings_efficiency = 0.05
+}
+
+ba_cultural_vedic_recitation_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:vedic }
+	research_speed_modifier = 0.03
+}
+
+ba_cultural_jomon_lacquer_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = workforce_specialization_advance
+	potential = { culture = culture:jomon }
+	global_pottery_output_modifier = 0.03
+}
+
+ba_cultural_lapita_navigation_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = sailing_advance
+	potential = { OR = { culture = culture:lapita culture = culture:austronesian } }
+	naval_unit_attrition = -0.05
+}
+
+ba_cultural_dilmun_transshipment_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = long_distance_trade_advance
+	potential = { culture = culture:dilmunite }
+	allow = { has_embraced_institution = institution:bronze_routes }
+	global_merchant_capacity_modifier = 0.05
+}
+
+ba_cultural_nubian_goldwashing_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = mining_advance
+	potential = { culture = culture:nubian }
+	global_goods_gold_output_modifier = 0.05
+}
+
+ba_cultural_olmec_jade_advance = {
+	age = age_1_traditions
+	icon = agriculture_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:olmec }
+	monthly_prestige = 0.0041667
+}

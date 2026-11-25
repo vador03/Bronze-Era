@@ -1,0 +1,91 @@
+# Cultural advances from Bronze_Age_Advances_Culturelles.xlsx (Iron).
+
+ba_cultural_assyrian_campaign_relays_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = standardized_rations_advance
+	potential = { culture = culture:assyrian }
+	global_supply_limit_modifier = 0.05
+}
+
+ba_cultural_phrygian_wood_inlay_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = workforce_specialization_advance
+	potential = { culture = culture:phrygian }
+	global_jewelry_output_modifier = 0.05
+}
+
+ba_cultural_zhou_ancestral_lineages_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = lineage_authority
+	potential = { culture = culture:zhou }
+	nobles_estate_satisfaction_recovery = 0.002
+}
+
+ba_cultural_phoenician_cedar_supply_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = sailing_advance
+	potential = { OR = { culture = culture:phoenician culture = culture:phoenician_punic } }
+	allow = { has_embraced_institution = institution:commercial_counters }
+	navy_galley_build_cost_modifier = -0.05
+}
+
+ba_cultural_aramaean_caravan_brokers_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = trade_caravans
+	potential = { culture = culture:aramaean }
+	global_merchant_capacity_modifier = 0.05
+}
+
+ba_cultural_latial_hut_urns_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ceremonial_burial_advance
+	potential = { OR = { culture = culture:latial culture = culture:latin } }
+	monthly_prestige = 0.0041667
+}
+
+ba_cultural_colchian_bronze_axes_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = tools_maker_bronze_recipe_advance
+	potential = { culture = culture:colchian }
+	global_tools_output_modifier = 0.05
+}
+
+ba_cultural_vedic_sacrificial_specialists_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:vedic }
+	clergy_estate_satisfaction_recovery = 0.002
+}
+
+ba_cultural_mumun_paddy_fields_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = agriculture_advance
+	potential = { culture = culture:mumun }
+	global_rice_output_modifier = 0.05
+}
+
+ba_cultural_tartessian_silver_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = mining_advance
+	potential = { culture = culture:tartessian }
+	allow = { has_embraced_institution = institution:commercial_counters }
+	global_silver_output_modifier = 0.05
+}
+
+ba_cultural_nuragic_bronzetti_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:nuragic }
+	monthly_prestige = 0.0041667
+}
