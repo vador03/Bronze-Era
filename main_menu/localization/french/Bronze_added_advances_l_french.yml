@@ -155,3 +155,6 @@
   ba_republican_institutions_reform_desc: "Des magistratures non héréditaires exercent l'autorité publique."
   ba_clan_confederation_reform: "Confédération clanique"
   ba_clan_confederation_reform_desc: "Des clans autonomes se gouvernent par un conseil commun."
+
+  MODIFIER_TYPE_NAME_global_bronze_age_bronze_output_modifier: "Production de bronze"
+  MODIFIER_TYPE_DESC_global_bronze_age_bronze_output_modifier: "Modifie la production de bronze dans tout le pays."
