@@ -7,7 +7,12 @@ ba_early_coinage_advance = {
 	age = age_3_discovery
 	icon = peer_polities_advance
 	requires = commodity_money_advance
-	potential = { OR = { original_capital ?= { region = region:anatolia_region } original_capital ?= { area = area:aegean_archipelago_area } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:anatolia_region }
+			original_capital ?= { area = area:aegean_archipelago_area }
+		}
+	}
 	allow = { current_date >= 560.1.1 }
 	selling_efficiency = 0.05
 }
@@ -134,7 +139,7 @@ ba_trireme_construction_advance = {
 	age = age_3_discovery
 	icon = peer_polities_advance
 	requires = ba_reinforced_hulls_advance
-	allow = { has_embraced_institution = institution:mediterranean_colonization }
+	allow = { has_embraced_institution = institution:mediterranean_colonization current_date >= 610.1.1 }
 	unlock_unit = n_ba_trireme
 }
 

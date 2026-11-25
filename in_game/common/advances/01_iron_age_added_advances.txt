@@ -23,7 +23,14 @@ ba_olive_presses_advance = {
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_rural_reconstruction_advance
-	potential = { OR = { original_capital ?= { region = region:italy_region } original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:maghreb_region } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:italy_region }
+			original_capital ?= { region = region:balkan_region }
+			original_capital ?= { region = region:anatolia_region }
+			original_capital ?= { region = region:maghreb_region }
+		}
+	}
 	global_olives_output_modifier = 0.10
 }
 
@@ -31,7 +38,14 @@ ba_wine_presses_advance = {
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_rural_reconstruction_advance
-	potential = { OR = { original_capital ?= { region = region:italy_region } original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:maghreb_region } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:italy_region }
+			original_capital ?= { region = region:balkan_region }
+			original_capital ?= { region = region:anatolia_region }
+			original_capital ?= { region = region:maghreb_region }
+		}
+	}
 	global_wine_output_modifier = 0.10
 }
 
@@ -87,7 +101,14 @@ ba_naval_ramming_advance = {
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_reinforced_hulls_advance
-	potential = { OR = { original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:crescent_region } original_capital ?= { region = region:egypt_region } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:balkan_region }
+			original_capital ?= { region = region:anatolia_region }
+			original_capital ?= { region = region:crescent_region }
+			original_capital ?= { region = region:egypt_region }
+		}
+	}
 	allow = { has_embraced_institution = institution:commercial_counters }
 	navy_galley_power = 0.05
 }
@@ -96,8 +117,15 @@ ba_early_biremes_advance = {
 	age = age_2_renaissance
 	icon = iron_metallurgy_advance
 	requires = ba_naval_ramming_advance
-	potential = { OR = { original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:crescent_region } original_capital ?= { region = region:egypt_region } } }
-	allow = { has_embraced_institution = institution:commercial_counters }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:balkan_region }
+			original_capital ?= { region = region:anatolia_region }
+			original_capital ?= { region = region:crescent_region }
+			original_capital ?= { region = region:egypt_region }
+		}
+	}
+	allow = { has_embraced_institution = institution:commercial_counters current_date >= 360.1.1 }
 	unlock_unit = n_ba_bireme
 }
 
@@ -150,7 +178,12 @@ ba_mounted_archery_advance = {
 	age = age_2_renaissance
 	icon = unlock_iron_horsemen_advance
 	requires = unlock_iron_horsemen_advance
-	potential = { OR = { original_capital ?= { region = region:crescent_region } original_capital ?= { region = region:steppes_region } } }
+	potential = {
+		OR = {
+			original_capital ?= { region = region:crescent_region }
+			original_capital ?= { region = region:steppes_region }
+		}
+	}
 	allow = { has_embraced_institution = institution:iron_metallurgy }
 	unlock_unit = a_ba_mounted_archers
 }
