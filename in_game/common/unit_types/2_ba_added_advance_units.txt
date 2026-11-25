@@ -1,0 +1,46 @@
+# Units unlocked by the added Iron and Archaic advances.
+
+n_ba_bireme = {
+	copy_from = n_age_1_traditions_galley
+	age = "age_2_renaissance"
+	hull_size = 1
+	upgrades_to = n_ba_trireme
+	mercenaries_per_location = {
+		pop_type = laborers
+		multiply = 0.02
+	}
+}
+
+a_ba_mounted_archers = {
+	copy_from = a_bronze_age_1_traditions_light_cavalry
+	age = "age_2_renaissance"
+	initiative = 1
+	mercenaries_per_location = {
+		pop_type = nobles
+		multiply = 0.10
+	}
+	gfx_tags = { archer_tag light_tag }
+}
+
+a_ba_hoplites = {
+	copy_from = a_bronze_age_1_traditions_heavy_infantry
+	age = "age_3_discovery"
+	strength_damage_taken = -0.05
+	mercenaries_per_location = {
+		pop_type = peasants
+		multiply = 0.05
+	}
+	maintenance_demand = spearmen_infantry_maintenance
+	construction_demand = spearmen_infantry_construction
+	gfx_tags = { heavy_tag }
+}
+
+n_ba_trireme = {
+	copy_from = n_age_1_traditions_galley
+	age = "age_3_discovery"
+	hull_size = 2
+	mercenaries_per_location = {
+		pop_type = laborers
+		multiply = 0.02
+	}
+}

@@ -1,0 +1,20 @@
+# Civic law unlocked by ba_civic_citizenship_advance.
+
+ba_citizenship_law = {
+	law_category = socioeconomic
+
+	ba_citizenship_customary = {
+		country_modifier = {
+			peasants_estate_target_satisfaction = 0.02
+		}
+		years = 2
+	}
+
+	ba_citizenship_coded = {
+		country_modifier = {
+			country_cabinet_efficiency = 0.05
+			burghers_estate_target_satisfaction = 0.02
+		}
+		years = 2
+	}
+}

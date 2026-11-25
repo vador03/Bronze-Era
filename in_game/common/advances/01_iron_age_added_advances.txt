@@ -1,0 +1,212 @@
+# Additions from Bronze_Age_Advances_Codex.xlsx (Iron).
+# Keep these branches separate from the existing advance tree.
+
+# Commune
+
+ba_rural_reconstruction_advance = {
+	age = age_2_renaissance
+	icon = dispersion_of_authority_advance
+	requires = dispersion_of_authority_advance
+	global_construction_speed = 0.10
+}
+
+ba_agricultural_terracing_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_rural_reconstruction_advance
+	global_wheat_output_modifier = 0.05
+	global_millet_output_modifier = 0.05
+	global_rice_output_modifier = 0.05
+}
+
+ba_olive_presses_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_rural_reconstruction_advance
+	potential = { OR = { original_capital ?= { region = region:italy_region } original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:maghreb_region } } }
+	global_olives_output_modifier = 0.10
+}
+
+ba_wine_presses_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_rural_reconstruction_advance
+	potential = { OR = { original_capital ?= { region = region:italy_region } original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:maghreb_region } } }
+	global_wine_output_modifier = 0.10
+}
+
+ba_urban_revival_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_rural_reconstruction_advance
+	global_monthly_development = 0.0005
+}
+
+ba_regional_sanctuaries_advance = {
+	age = age_2_renaissance
+	icon = ritual_sites_advance
+	requires = ritual_sites_advance
+	unlock_building = ba_regional_sanctuary
+}
+
+ba_hero_cults_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_regional_sanctuaries_advance
+	potential = { culture = { has_culture_group = culture_group:greek_group } }
+	monthly_prestige = 0.008333
+}
+
+# Institution: commercial_counters
+
+ba_coastal_pilotage_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = sailing_advance
+	allow = { has_embraced_institution = institution:commercial_counters }
+	naval_unit_attrition = -0.10
+}
+
+ba_reinforced_hulls_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_coastal_pilotage_advance
+	allow = { has_embraced_institution = institution:commercial_counters }
+	naval_damage_taken = -0.05
+}
+
+ba_steering_oars_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_coastal_pilotage_advance
+	allow = { has_embraced_institution = institution:commercial_counters }
+	navy_movement_speed = 0.05
+}
+
+ba_naval_ramming_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_reinforced_hulls_advance
+	potential = { OR = { original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:crescent_region } original_capital ?= { region = region:egypt_region } } }
+	allow = { has_embraced_institution = institution:commercial_counters }
+	navy_galley_power = 0.05
+}
+
+ba_early_biremes_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_naval_ramming_advance
+	potential = { OR = { original_capital ?= { region = region:balkan_region } original_capital ?= { region = region:anatolia_region } original_capital ?= { region = region:crescent_region } original_capital ?= { region = region:egypt_region } } }
+	allow = { has_embraced_institution = institution:commercial_counters }
+	unlock_unit = n_ba_bireme
+}
+
+ba_maritime_warehouses_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = commercial_districts
+	allow = { has_embraced_institution = institution:commercial_counters }
+	global_merchant_capacity_modifier = 0.05
+}
+
+ba_tyrian_purple_advance = {
+	age = age_2_renaissance
+	icon = private_commerce
+	requires = private_commerce
+	potential = { culture = culture:phoenician }
+	allow = { has_embraced_institution = institution:commercial_counters }
+	global_dyes_output_modifier = 0.10
+}
+
+# Institution: iron_metallurgy
+
+ba_iron_agricultural_tools_advance = {
+	age = age_2_renaissance
+	icon = iron_tools_maker_maintenance_advance
+	requires = iron_tools_maker_maintenance_advance
+	allow = { has_embraced_institution = institution:iron_metallurgy }
+	global_wheat_output_modifier = 0.05
+	global_millet_output_modifier = 0.05
+	global_rice_output_modifier = 0.05
+}
+
+ba_iron_woodworking_advance = {
+	age = age_2_renaissance
+	icon = iron_tools_maker_maintenance_advance
+	requires = iron_tools_maker_maintenance_advance
+	allow = { has_embraced_institution = institution:iron_metallurgy }
+	global_lumber_output_modifier = 0.05
+}
+
+ba_iron_masonry_tools_advance = {
+	age = age_2_renaissance
+	icon = iron_tools_maker_maintenance_advance
+	requires = iron_tools_maker_maintenance_advance
+	allow = { has_embraced_institution = institution:iron_metallurgy }
+	global_construction_speed = 0.05
+}
+
+ba_mounted_archery_advance = {
+	age = age_2_renaissance
+	icon = unlock_iron_horsemen_advance
+	requires = unlock_iron_horsemen_advance
+	potential = { OR = { original_capital ?= { region = region:crescent_region } original_capital ?= { region = region:steppes_region } } }
+	allow = { has_embraced_institution = institution:iron_metallurgy }
+	unlock_unit = a_ba_mounted_archers
+}
+
+ba_siege_rams_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_siege_ladders_advance
+	potential = { original_capital ?= { region = region:crescent_region } }
+	allow = { has_embraced_institution = institution:iron_metallurgy }
+	siege_ability = 0.10
+}
+
+ba_urartian_fortresses_advance = {
+	age = age_2_renaissance
+	icon = iron_citadel_advance
+	requires = iron_citadel_advance
+	potential = { culture = culture:urartian }
+	allow = { has_embraced_institution = institution:iron_metallurgy }
+	global_defensive = 0.10
+}
+
+# Institution: tribal_migrations
+
+ba_clan_confederations_advance = {
+	age = age_2_renaissance
+	icon = peer_polities_advance
+	requires = peer_polities_advance
+	potential = { government_type = government_type:tribe }
+	allow = { has_embraced_institution = institution:tribal_migrations }
+	unlock_government_reform = ba_clan_confederation_reform
+}
+
+ba_foreign_clan_integration_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_clan_confederations_advance
+	potential = { government_type = government_type:tribe }
+	allow = { has_embraced_institution = institution:tribal_migrations }
+	add_accepted_culture_cost_modifier = -0.10
+}
+
+ba_seasonal_pastoral_routes_advance = {
+	age = age_2_renaissance
+	icon = animal_husbandry_advance
+	requires = animal_husbandry_advance
+	potential = { government_type = government_type:tribe }
+	allow = { has_embraced_institution = institution:tribal_migrations }
+	global_livestock_output_modifier = 0.05
+}
+
+ba_land_reclamation_advance = {
+	age = age_2_renaissance
+	icon = iron_metallurgy_advance
+	requires = ba_rural_reconstruction_advance
+	allow = { has_embraced_institution = institution:tribal_migrations }
+	rural_migration_attraction = 0.05
+}
+

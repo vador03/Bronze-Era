@@ -1,0 +1,23 @@
+# Reforms unlocked by the added advances.
+
+ba_clan_confederation_reform = {
+	age = age_2_renaissance
+	government = tribe
+	potential = { government_type = government_type:tribe }
+	country_modifier = {
+		diplomatic_capacity = 1
+		global_levy_size_modifier = 0.05
+	}
+	years = 2
+}
+
+ba_republican_institutions_reform = {
+	age = age_3_discovery
+	government = republic
+	potential = { government_type = government_type:republic }
+	country_modifier = {
+		country_cabinet_efficiency = 0.05
+		monthly_republican_tradition = 0.03
+	}
+	years = 2
+}

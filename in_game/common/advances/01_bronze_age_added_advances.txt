@@ -1,0 +1,124 @@
+# Additions from Bronze_Age_Advances_Codex.xlsx (Bronze).
+# Keep these branches separate from the existing advance tree.
+
+# Commune
+
+ba_animal_drawn_plough_advance = {
+	age = age_1_traditions
+	icon = animal_husbandry_advance
+	requires = animal_husbandry_advance
+	global_wheat_output_modifier = 0.05
+	global_millet_output_modifier = 0.05
+	global_rice_output_modifier = 0.05
+}
+
+ba_specialized_weaving_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = workforce_specialization_advance
+	global_cloth_output_modifier = 0.05
+}
+
+ba_pottery_kilns_advance = {
+	age = age_1_traditions
+	icon = masonry_advance
+	requires = masonry_advance
+	global_pottery_output_modifier = 0.05
+}
+
+ba_sacred_groves_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = ritual_sites_advance
+	clergy_estate_target_satisfaction = 0.05
+}
+
+# Institution: bronze_routes
+
+ba_bronze_ingot_casting_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = standard_measurements_advance
+	allow = { has_embraced_institution = institution:bronze_routes }
+	merchant_maintenance_efficiency = 0.05
+}
+
+ba_amber_exchange_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = long_distance_trade_advance
+	potential = { OR = { original_capital ?= { region = region:baltic_region } original_capital ?= { region = region:north_german_region } original_capital ?= { region = region:south_german_region } original_capital ?= { region = region:carpathia_region } } }
+	allow = { has_embraced_institution = institution:bronze_routes }
+	global_merchant_capacity_modifier = 0.05
+}
+
+# Institution: chariot_warfare
+
+ba_bronze_scale_armour_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = commodity_weaponry_advance
+	allow = { has_embraced_institution = institution:chariot_warfare }
+	army_heavy_infantry_power = 0.05
+}
+
+ba_siege_ladders_advance = {
+	age = age_1_traditions
+	icon = organized_units_advance
+	requires = organized_units_advance
+	allow = { has_embraced_institution = institution:chariot_warfare }
+	siege_ability = 0.05
+}
+
+# Institution: palatial_economy
+
+ba_scribal_schools_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = elite_scripts_advance
+	allow = { has_embraced_institution = institution:palatial_economy }
+	global_monthly_literacy = 0.005
+}
+
+ba_temple_landholdings_advance = {
+	age = age_1_traditions
+	icon = land_property_advance
+	requires = land_property_advance
+	allow = { has_embraced_institution = institution:palatial_economy }
+	global_clergy_estate_power = 0.05
+}
+
+# Commune
+
+ba_nuragic_towers_advance = {
+	age = age_1_traditions
+	icon = hill_forts_advance
+	requires = hill_forts_advance
+	potential = { culture = culture:nuragic }
+	global_defensive = 0.10
+}
+
+ba_nordic_rock_carvings_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = ritual_sites_advance
+	potential = { culture = culture:nordic }
+	monthly_prestige = 0.008333
+}
+
+ba_oracle_bone_divination_advance = {
+	age = age_1_traditions
+	icon = ritual_sites_advance
+	requires = ritual_sites_advance
+	potential = { original_capital ?= { region = region:north_china_region } }
+	monthly_legitimacy = 0.008333
+}
+
+ba_piece_mould_casting_advance = {
+	age = age_1_traditions
+	icon = bronze_foundry_advance
+	requires = bronze_foundry_advance
+	potential = { OR = { original_capital ?= { region = region:north_china_region } original_capital ?= { region = region:east_china_region } original_capital ?= { region = region:south_china_region } original_capital ?= { region = region:west_china_region } } }
+	global_bronze_age_bronze_output_modifier = 0.10
+}
+

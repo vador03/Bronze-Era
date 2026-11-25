@@ -1,0 +1,76 @@
+# Buildings unlocked by the added Iron and Archaic advances.
+
+ba_regional_sanctuary = {
+	is_foreign = no
+	max_levels = 1
+	pop_type = clergy
+	category = religious_category
+	employment_size = religious_building_employment
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+	build_time = religious_building_time
+	construction_demand = town_building_construction
+	unique_production_methods = {
+		ba_regional_sanctuary_maintenance = {
+			pottery = 0.1
+			tools = 0.05
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_clergy_estate_power = 0.05
+		local_unrest = -0.01
+	}
+}
+
+ba_public_square = {
+	is_foreign = no
+	max_levels = 1
+	pop_type = burghers
+	category = government_category
+	employment_size = construction_employment
+	town = yes
+	city = yes
+	megalopolis = yes
+	build_time = government_build_time
+	construction_demand = cultural_building_construction
+	unique_production_methods = {
+		ba_public_square_maintenance = {
+			stone = 0.1
+			tools = 0.05
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_max_control = 0.03
+		local_merchant_capacity = 0.05
+	}
+}
+
+ba_monumental_stone_temple = {
+	is_foreign = no
+	max_levels = 1
+	pop_type = clergy
+	category = monumental_building_category
+	employment_size = construction_employment
+	town = no
+	city = yes
+	megalopolis = yes
+	expensive = yes
+	build_time = bronze_age_monument_build_time
+	construction_demand = bronze_age_monument_construction
+	unique_production_methods = {
+		ba_monumental_stone_temple_maintenance = {
+			stone = 0.2
+			masonry = 0.1
+			category = building_maintenance
+		}
+	}
+	modifier = {
+		local_clergy_estate_power = 0.10
+		local_cultural_influence = 0.10
+		local_max_control = 0.05
+	}
+}

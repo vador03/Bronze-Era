@@ -1,0 +1,200 @@
+# Additions from Bronze_Age_Advances_Codex.xlsx (Archaic).
+# Keep these branches separate from the existing advance tree.
+
+# Commune
+
+ba_early_coinage_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = commodity_money_advance
+	potential = { OR = { original_capital ?= { region = region:anatolia_region } original_capital ?= { area = area:aegean_archipelago_area } } }
+	allow = { current_date >= 560.1.1 }
+	selling_efficiency = 0.05
+}
+
+ba_civic_citizenship_advance = {
+	age = age_3_discovery
+	icon = representative_authority
+	requires = representative_authority
+	unlock_law = ba_citizenship_law
+}
+
+ba_republican_institutions_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_civic_citizenship_advance
+	unlock_government_reform = ba_republican_institutions_reform
+}
+
+ba_public_squares_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_urban_revival_advance
+	unlock_building = ba_public_square
+}
+
+ba_urban_drainage_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_public_squares_advance
+	global_disease_resistance = 0.05
+}
+
+ba_monumental_stone_temples_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_regional_sanctuaries_advance
+	unlock_building = ba_monumental_stone_temple
+}
+
+ba_mercenary_recruitment_advance = {
+	age = age_3_discovery
+	icon = community_military_obligation
+	requires = community_military_obligation
+	hire_mercenary_premium_cost_modifier = -0.05
+}
+
+ba_defensive_leagues_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = peer_polities_advance
+	diplomatic_capacity = 1
+}
+
+# Institution: hoplite_phalanx
+
+ba_hoplite_equipment_advance = {
+	age = age_3_discovery
+	icon = steel_edges
+	requires = steel_edges
+	allow = { has_embraced_institution = institution:hoplite_phalanx }
+	unlock_unit = a_ba_hoplites
+}
+
+ba_phalanx_drill_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_hoplite_equipment_advance
+	allow = { has_embraced_institution = institution:hoplite_phalanx }
+	discipline = 0.02
+}
+
+ba_citizen_military_service_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_civic_citizenship_advance
+	allow = { has_embraced_institution = institution:hoplite_phalanx }
+	global_levy_size_modifier = 0.05
+}
+
+ba_phalanx_officers_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_phalanx_drill_advance
+	allow = { has_embraced_institution = institution:hoplite_phalanx }
+	land_morale_modifier = 0.05
+}
+
+ba_spartan_training_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_phalanx_drill_advance
+	potential = { has_or_had_tag = SPART }
+	allow = { has_embraced_institution = institution:hoplite_phalanx }
+	experience_decay = -0.05
+}
+
+# Institution: mediterranean_colonization
+
+ba_colonial_charters_advance = {
+	age = age_3_discovery
+	icon = provincial_governors
+	requires = provincial_governors
+	allow = { has_embraced_institution = institution:mediterranean_colonization OR = { NOT = { bronze_archaic_greek_country = yes } has_advance = bronze_archaic_greek_colonies } }
+	create_colonial_charter_cost_modifier = -0.10
+}
+
+ba_colonial_autonomy_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_colonial_charters_advance
+	allow = { has_embraced_institution = institution:mediterranean_colonization }
+	subject_loyalty = 5
+}
+
+ba_colonial_supply_networks_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_colonial_charters_advance
+	allow = { has_embraced_institution = institution:mediterranean_colonization }
+	colonial_range_modifier = 0.10
+}
+
+ba_trireme_construction_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_reinforced_hulls_advance
+	allow = { has_embraced_institution = institution:mediterranean_colonization }
+	unlock_unit = n_ba_trireme
+}
+
+ba_naval_dockyards_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_trireme_construction_advance
+	allow = { has_embraced_institution = institution:mediterranean_colonization }
+	navy_repair_efficiency = 0.10
+}
+
+ba_naval_infantry_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_naval_dockyards_advance
+	allow = { has_embraced_institution = institution:mediterranean_colonization }
+	naval_damage_done = 0.05
+}
+
+# Institution: phoenician_alphabet
+
+ba_public_inscriptions_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = alphabetic_script_advance
+	allow = { has_embraced_institution = institution:phoenician_alphabet }
+	global_max_literacy = 1
+}
+
+ba_civic_records_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_public_inscriptions_advance
+	allow = { has_embraced_institution = institution:phoenician_alphabet }
+	country_cabinet_efficiency = 0.05
+}
+
+ba_literary_education_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_public_inscriptions_advance
+	allow = { has_embraced_institution = institution:phoenician_alphabet }
+	global_monthly_literacy = 0.005
+}
+
+ba_historical_chronicles_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_literary_education_advance
+	allow = { has_embraced_institution = institution:phoenician_alphabet }
+	monthly_prestige = 0.008333
+}
+
+# Culturelle
+
+ba_etruscan_augury_advance = {
+	age = age_3_discovery
+	icon = peer_polities_advance
+	requires = ba_public_inscriptions_advance
+	potential = { culture = culture:etruscan }
+	monthly_stability = 0.008333
+}
+
