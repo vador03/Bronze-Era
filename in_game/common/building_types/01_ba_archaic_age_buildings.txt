@@ -134,7 +134,7 @@ ba_mint = {
 	unique_production_methods = {
 		ba_mint_maintenance = {
 			tools = 0.15
-			charcoal = 0.10
+			lumber = 0.10
 			category = building_maintenance
 		}
 	}
@@ -194,6 +194,7 @@ ba_civic_armoury = {
 	}
 	modifier = {
 		local_manpower = 0.01
+		can_recruit_regiment_in_this_location = yes
 	}
 }
 
@@ -369,6 +370,7 @@ ba_marine_barracks = {
 	}
 	modifier = {
 		local_manpower = 0.005
+		can_recruit_regiment_in_this_location = yes
 	}
 }
 
@@ -640,5 +642,6 @@ ba_nomadic_horse_camp = {
 	}
 	modifier = {
 		local_manpower = 0.005
+		can_recruit_regiment_in_this_location = yes
 	}
 }

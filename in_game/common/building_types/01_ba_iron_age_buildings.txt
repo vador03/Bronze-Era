@@ -27,6 +27,7 @@ ba_mounted_archery_camp = {
 	}
 	modifier = {
 		local_manpower = 0.005
+		can_recruit_regiment_in_this_location = yes
 	}
 }
 
