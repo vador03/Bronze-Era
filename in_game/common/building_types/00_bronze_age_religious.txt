@@ -284,7 +284,7 @@ temple_healing_sanctuary = {
 	}
 
 	possible_production_methods = {
-		temple_maintenance
+		bronze_temple_maintenance
 	}
 
 
@@ -324,7 +324,7 @@ temple_court = {
 	}
 
 	possible_production_methods = {
-		temple_maintenance
+		bronze_temple_maintenance
 	}
 
 	construction_demand = bronze_religious_building_construction
