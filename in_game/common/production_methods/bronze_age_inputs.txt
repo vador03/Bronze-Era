@@ -40,6 +40,15 @@ bronze_megalithic_monument_maintenance = {
 	category = building_maintenance
 }
 
+bronze_temple_maintenance = {
+	bronze_age_tablets = 0.03
+    cloth = 0.02
+    copper = 0.02
+    tools = 0.01
+    beeswax = 0.05
+	category = building_maintenance
+}
+
 scribe_tablets_maintenance = {
 	bronze_age_tablets = 1
 	lumber = 0.1
