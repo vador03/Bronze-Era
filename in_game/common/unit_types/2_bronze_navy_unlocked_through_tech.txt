@@ -33,8 +33,6 @@ n_long_boat = {
 
 	transport_capacity = 0.04
 
-	upgrades_to = n_traditional_galley
-
 	mercenaries_per_location = {
 		pop_type = laborers
 		multiply = 0.02
