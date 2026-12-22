@@ -1,0 +1,603 @@
+# Bronze Era: named cults where documented, local titles elsewhere.
+# Shared patrons are defined once; each religion has its own roster.
+
+be_patron_hapi = {
+	icon = god_folk_green
+	religion = kemetic
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_ptah = {
+	icon = god_folk_orange
+	religion = kemetic
+	country_modifier = { global_construction_speed = 0.03 }
+}
+
+be_patron_shamash = {
+	icon = god_folk_yellow
+	religion = mesopotamian
+	religion = assyrian
+	country_modifier = { global_max_control = 0.01 }
+}
+
+be_patron_ea = {
+	icon = god_folk_brown
+	religion = mesopotamian
+	religion = dilmunite
+	country_modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_patron_adad = {
+	icon = god_folk_green
+	religion = assyrian
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_marduk = {
+	icon = god_folk_purple
+	religion = babylonian
+	country_modifier = { monthly_legitimacy = 0.02 }
+}
+
+be_patron_nabu = {
+	icon = god_folk_purple
+	religion = babylonian
+	country_modifier = { country_cabinet_efficiency = 0.02 }
+}
+
+be_patron_enki = {
+	icon = god_folk_orange
+	religion = sumerian
+	country_modifier = { global_construction_speed = 0.03 }
+}
+
+be_patron_inanna = {
+	icon = god_folk_red
+	is_female = yes
+	religion = sumerian
+	country_modifier = { prestige_from_land_battle = 0.04 }
+}
+
+be_patron_utu = {
+	icon = god_folk_yellow
+	religion = sumerian
+	country_modifier = { global_max_control = 0.01 }
+}
+
+be_patron_arinna = {
+	icon = god_folk_yellow
+	is_female = yes
+	religion = hittite
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_shaushka = {
+	icon = god_folk_red
+	is_female = yes
+	religion = hittite
+	country_modifier = { prestige_from_land_battle = 0.04 }
+}
+
+be_patron_tarhunza = {
+	icon = god_folk_green
+	religion = luwian
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_tiyaz = {
+	icon = god_folk_white
+	religion = luwian
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_runtiya = {
+	icon = god_folk_green
+	religion = luwian
+	country_modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+be_patron_el = {
+	icon = god_folk_purple
+	religion = canaanite
+	country_modifier = { country_cabinet_efficiency = 0.02 }
+}
+
+be_patron_athirat = {
+	icon = god_folk_white
+	is_female = yes
+	religion = canaanite
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_lady_byblos = {
+	icon = god_folk_purple
+	is_female = yes
+	religion = phoenician
+	country_modifier = { global_trade_center_power = 0.03 }
+}
+
+be_patron_astarte = {
+	icon = god_folk_blue
+	is_female = yes
+	religion = phoenician
+	country_modifier = { global_trade_protection_factor = 0.04 }
+}
+
+be_patron_western_harbour = {
+	icon = god_folk_blue
+	religion = punic
+	country_modifier = { global_trade_protection_factor = 0.04 }
+}
+
+be_patron_carthage_founders = {
+	icon = god_folk_yellow
+	religion = punic
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_baal_ugarit = {
+	icon = god_folk_green
+	religion = ugaritic
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_anat = {
+	icon = god_folk_red
+	is_female = yes
+	religion = ugaritic
+	country_modifier = { land_morale_modifier = 0.02 }
+}
+
+be_patron_kothar = {
+	icon = god_folk_orange
+	religion = ugaritic
+	country_modifier = { global_construction_speed = 0.03 }
+}
+
+be_patron_desert_well = {
+	icon = god_folk_yellow
+	religion = arabian_pagan
+	religion = berber_pagan
+	religion = garamantian
+	country_modifier = { global_pop_food_consumption = -0.02 }
+}
+
+be_patron_caravan_star = {
+	icon = god_folk_brown
+	religion = arabian_pagan
+	country_modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+be_patron_enzak = {
+	icon = god_folk_purple
+	religion = dilmunite
+	country_modifier = { global_trade_center_power = 0.03 }
+}
+
+be_patron_almaqah = {
+	icon = god_folk_yellow
+	religion = sabaean
+	country_modifier = { global_max_control = 0.01 }
+}
+
+be_patron_athtar = {
+	icon = god_folk_green
+	religion = sabaean
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_inshushinak = {
+	icon = god_folk_brown
+	religion = elamite
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_napirisha = {
+	icon = god_folk_brown
+	religion = elamite
+	country_modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_patron_kiririsha = {
+	icon = god_folk_white
+	is_female = yes
+	religion = elamite
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_mithra = {
+	icon = god_folk_yellow
+	religion = iranic
+	country_modifier = { global_max_control = 0.01 }
+}
+
+be_patron_waters = {
+	icon = god_folk_green
+	religion = iranic
+	religion = naga
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_oasis_fire = {
+	icon = god_folk_white
+	religion = margian
+	religion = garamantian
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_canal = {
+	icon = god_folk_green
+	religion = margian
+	religion = khmer_rites
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_forge = {
+	icon = god_folk_orange
+	religion = kartvelian_pagan
+	religion = dacian_pagan
+	religion = tartessian
+	religion = britannic_pagan
+	country_modifier = { global_copper_output_modifier = 0.05 }
+}
+
+be_patron_grove = {
+	icon = god_folk_yellow
+	religion = kartvelian_pagan
+	religion = gaulish_pagan
+	religion = nordic_pagan
+	country_modifier = { global_beeswax_output_modifier = 0.05 }
+}
+
+be_patron_haldi = {
+	icon = god_folk_brown
+	religion = urartian
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_teisheba = {
+	icon = god_folk_green
+	religion = urartian
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_shivini = {
+	icon = god_folk_pink
+	religion = urartian
+	country_modifier = { monthly_prestige = 0.01 }
+}
+
+be_patron_high_fire = {
+	icon = god_folk_yellow
+	religion = armenian_pagan
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_pass = {
+	icon = god_folk_brown
+	religion = armenian_pagan
+	religion = caucasian_pagan
+	country_modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+be_patron_spring = {
+	icon = god_folk_brown
+	religion = caucasian_pagan
+	religion = thracian_pagan
+	religion = iberian_pagan
+	religion = andean_rites
+	religion = Lankan
+	country_modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_patron_sky = {
+	icon = god_folk_red
+	religion = steppe_pagan
+	religion = saka_pagan
+	country_modifier = { army_light_cavalry_power = 0.02 }
+}
+
+be_patron_hearth = {
+	icon = god_folk_white
+	religion = steppe_pagan
+	religion = bilozerka_rites
+	religion = italic_pagan
+	religion = baltic_pagan
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_dawn = {
+	icon = god_folk_brown
+	religion = saka_pagan
+	country_modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+be_patron_papaios = {
+	icon = god_folk_yellow
+	religion = scythian_pagan
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_api = {
+	icon = god_folk_green
+	is_female = yes
+	religion = scythian_pagan
+	country_modifier = { global_livestock_output_modifier = 0.05 }
+}
+
+be_patron_herd = {
+	icon = god_folk_green
+	religion = bilozerka_rites
+	religion = lusitanian_pagan
+	country_modifier = { global_livestock_output_modifier = 0.05 }
+}
+
+be_patron_peak = {
+	icon = god_folk_brown
+	religion = minoan
+	religion = dacian_pagan
+	religion = andean_rites
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_cave = {
+	icon = god_folk_pink
+	religion = minoan
+	religion = iberian_pagan
+	country_modifier = { skill_of_new_artists = 0.03 }
+}
+
+be_patron_zeus = {
+	icon = god_folk_yellow
+	religion = hellenic
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_athena = {
+	icon = god_folk_brown
+	is_female = yes
+	religion = hellenic
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_hera = {
+	icon = god_folk_white
+	is_female = yes
+	religion = hellenic
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_rider = {
+	icon = god_folk_red
+	religion = thracian_pagan
+	country_modifier = { global_horses_output_modifier = 0.05 }
+}
+
+be_patron_ridge = {
+	icon = god_folk_brown
+	religion = illyrian_pagan
+	religion = lusitanian_pagan
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_tide = {
+	icon = god_folk_blue
+	religion = illyrian_pagan
+	religion = britannic_pagan
+	religion = austronesian_rites
+	country_modifier = { global_fish_output_modifier = 0.05 }
+}
+
+be_patron_father_sky = {
+	icon = god_folk_purple
+	religion = italic_pagan
+	country_modifier = { monthly_legitimacy = 0.02 }
+}
+
+be_patron_uni = {
+	icon = god_folk_yellow
+	is_female = yes
+	religion = etruscan
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_menrva = {
+	icon = god_folk_pink
+	is_female = yes
+	religion = etruscan
+	country_modifier = { skill_of_new_artists = 0.03 }
+}
+
+be_patron_well = {
+	icon = god_folk_brown
+	religion = nuragic
+	religion = harappan
+	country_modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_patron_ancestors = {
+	icon = god_folk_white
+	religion = nuragic
+	religion = shang_rites
+	religion = zhou_rites
+	religion = khmer_rites
+	religion = wu_religion
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_estuary = {
+	icon = god_folk_purple
+	religion = tartessian
+	country_modifier = { global_trade_center_power = 0.03 }
+}
+
+be_patron_ford = {
+	icon = god_folk_orange
+	religion = gaulish_pagan
+	country_modifier = { selling_efficiency = 0.02 }
+}
+
+be_patron_sun_ship = {
+	icon = god_folk_dark_blue
+	religion = nordic_pagan
+	religion = norse
+	country_modifier = { global_maritime_presence_modifier = 0.04 }
+}
+
+be_patron_oak = {
+	icon = god_folk_red
+	religion = baltic_pagan
+	religion = Germanic_pagan
+	country_modifier = { land_morale_modifier = 0.02 }
+}
+
+be_patron_lake = {
+	icon = god_folk_blue
+	religion = finnic_pagan
+	country_modifier = { global_fish_output_modifier = 0.05 }
+}
+
+be_patron_hunt = {
+	icon = god_folk_green
+	religion = finnic_pagan
+	country_modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+be_patron_agni = {
+	icon = god_folk_yellow
+	religion = vedic
+	country_modifier = { tolerance_own = 0.25 }
+}
+
+be_patron_varuna = {
+	icon = god_folk_white
+	religion = vedic
+	country_modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_patron_village = {
+	icon = god_folk_brown
+	religion = dravidian_folk
+	religion = Lankan
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_rain = {
+	icon = god_folk_green
+	religion = dravidian_folk
+	religion = olmec_rites
+	religion = mayan_rites
+	country_modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_patron_seal = {
+	icon = god_folk_purple
+	religion = harappan
+	country_modifier = { global_trade_center_power = 0.03 }
+}
+
+be_patron_high_sun = {
+	icon = god_folk_brown
+	religion = berber_pagan
+	country_modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+be_patron_amun_nile = {
+	icon = god_folk_purple
+	religion = nubian
+	country_modifier = { monthly_legitimacy = 0.02 }
+}
+
+be_patron_cataract = {
+	icon = god_folk_blue
+	religion = nubian
+	country_modifier = { global_trade_protection_factor = 0.04 }
+}
+
+be_patron_prow = {
+	icon = god_folk_dark_blue
+	religion = sea_peoples_cult
+	country_modifier = { ship_build_speed = 0.04 }
+}
+
+be_patron_tempest = {
+	icon = god_folk_blue
+	religion = sea_peoples_cult
+	religion = norse
+	country_modifier = { global_trade_protection_factor = 0.04 }
+}
+
+be_patron_di = {
+	icon = god_folk_purple
+	religion = shang_rites
+	country_modifier = { monthly_legitimacy = 0.02 }
+}
+
+be_patron_river = {
+	icon = god_folk_blue
+	religion = shang_rites
+	religion = wu_religion
+	country_modifier = { global_fish_output_modifier = 0.05 }
+}
+
+be_patron_heaven = {
+	icon = god_folk_yellow
+	religion = zhou_rites
+	country_modifier = { global_max_control = 0.01 }
+}
+
+be_patron_sacred_tree = {
+	icon = god_folk_pink
+	religion = sanxingdui_rites
+	country_modifier = { skill_of_new_artists = 0.03 }
+}
+
+be_patron_sun_bird = {
+	icon = god_folk_pink
+	religion = sanxingdui_rites
+	country_modifier = { monthly_prestige = 0.01 }
+}
+
+be_patron_coast = {
+	icon = god_folk_blue
+	religion = jomon_rites
+	country_modifier = { global_fish_output_modifier = 0.05 }
+}
+
+be_patron_forest = {
+	icon = god_folk_green
+	religion = jomon_rites
+	country_modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+be_patron_navigator = {
+	icon = god_folk_dark_blue
+	religion = austronesian_rites
+	religion = lapita_rites
+	country_modifier = { global_maritime_presence_modifier = 0.04 }
+}
+
+be_patron_maize = {
+	icon = god_folk_brown
+	religion = olmec_rites
+	religion = mayan_rites
+	country_modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_patron_kiln = {
+	icon = god_folk_pink
+	religion = lapita_rites
+	country_modifier = { skill_of_new_artists = 0.03 }
+}
+
+be_patron_cobra = {
+	icon = god_folk_brown
+	religion = naga
+	country_modifier = { global_defensive = 0.03 }
+}
+
+be_patron_assembly = {
+	icon = god_folk_purple
+	religion = Germanic_pagan
+	country_modifier = { country_cabinet_efficiency = 0.02 }
+}

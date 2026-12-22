@@ -1,6 +1,6 @@
 # Bronze Era compatibility definitions.
-# These legacy keys are not placed by the 1205 BCE setup; they only satisfy hardcoded vanilla references
-# in map templates, monuments, scripted triggers, and old saves so the database does not produce null religions.
+# Only the five keys used in country/pop setup have active rites or bonuses.
+# Other entries only satisfy legacy references and must remain inert.
 
 anglican = {
 	color = rgb { 85 85 85 }
@@ -15,7 +15,13 @@ anglican = {
 a_fat_roog_religion = {
 	color = rgb { 85 85 85 }
 	group = bronze_legacy_reference_religion_group
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_monthly_food_modifier = 0.02
+		tolerance_heathen = 0.25
+		global_livestock_output_modifier = 0.05
 	}
 	opinions = {
 	}
@@ -495,7 +501,13 @@ chincha_religion = {
 chukchi_shamanism = {
 	color = rgb { 85 85 85 }
 	group = bronze_legacy_reference_religion_group
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_wild_game_output_modifier = 0.05
+		global_fish_output_modifier = 0.05
+		movement_speed_if_no_road = 0.02
 	}
 	opinions = {
 	}
@@ -1765,7 +1777,13 @@ nicobarese_religion = {
 norse = {
 	color = rgb { 52 84 213 }
 	group = bronze_legacy_reference_religion_group
+		religious_aspects = 1
 		definition_modifier = {
+			any_pop_can_be_slave = yes
+			allow_rgo_slave_demand = yes
+			ship_build_speed = 0.04
+			global_maritime_presence_modifier = 0.04
+			global_wild_game_output_modifier = 0.05
 		}
 		opinions = {
 		}
@@ -2625,7 +2643,13 @@ wetarese_religion = {
 wu_religion = {
 	color = rgb { 85 85 85 }
 	group = bronze_legacy_reference_religion_group
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_max_literacy = 1
+		stability_cost_efficiency = 0.02
+		global_monthly_food_modifier = 0.02
 	}
 	opinions = {
 	}
@@ -2685,7 +2709,13 @@ yopo_religion = {
 yukaghir_shamanism = {
 	color = rgb { 85 85 85 }
 	group = bronze_legacy_reference_religion_group
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_fur_output_modifier = 0.05
+		global_wild_game_output_modifier = 0.05
+		movement_speed_if_no_road = 0.02
 	}
 	opinions = {
 	}

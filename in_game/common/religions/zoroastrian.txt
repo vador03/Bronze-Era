@@ -6,6 +6,8 @@ zoroastrian = {
 	language = persian_language
 
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
 		tolerance_own = 1
 		# Vanilla medium_selling_efficiency_bonus is 0.1; keep its effect even
 		# if this mod overrides the vanilla script-values file.

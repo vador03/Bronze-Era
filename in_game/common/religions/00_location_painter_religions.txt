@@ -5,7 +5,13 @@ Lankan = {
 	group = folk_se_asian_group
 	language = Lankan
 	color = rgb { 165 151 165 }
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_monthly_food_modifier = 0.02
+		global_trade_center_power = 0.03
+		global_fish_output_modifier = 0.05
 	}
 
 	opinions = {
@@ -16,7 +22,13 @@ naga = {
 	group = folk_se_asian_group
 	language = Lankan
 	color = rgb { 213 52 211 }
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_defensive = 0.03
+		global_food_capacity_modifier = 0.04
+		global_monthly_food_modifier = 0.02
 	}
 
 	opinions = {
@@ -27,7 +39,13 @@ Formosan_Paganism = {
 	group = folk_se_asian_group
 	language = Formosan
 	color = rgb { 236 136 235 }
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_maritime_presence_modifier = 0.04
+		global_wild_game_output_modifier = 0.05
+		global_monthly_food_modifier = 0.02
 	}
 
 	opinions = {
@@ -38,7 +56,13 @@ Germanic_pagan = {
 	group = germanic_religion_group
 	language = germanic_bronze_language
 	color = rgb { 81 72 75 }
+	religious_aspects = 1
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
+		global_levy_size_modifier = 0.02
+		land_morale_modifier = 0.02
+		global_lumber_output_modifier = 0.05
 	}
 
 	opinions = {

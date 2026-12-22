@@ -81,31 +81,10 @@
 			}
 		}
 
-		#Adding gods to pagans
+		# Bronze Era uses its own religion groups, not vanilla's pagan test.
 		every_country = {
-			limit = {
-				is_country_religion_pagan = yes
-			}
-			save_scope_as = current_country
-			religion = {
-				#Add every god of their religion to the country
-				every_god_in_religion = {
-					limit = {
-						#Add any restriction for the addition of gods
-						OR = {
-							NOT = { this = god:huitzilopochtli_god }
-							AND = {
-								this = god:huitzilopochtli_god
-								scope:current_country = location:tenochtitlan.owner
-							}
-						}
-					}
-					scope:current_country = {
-						add_god = prev
-					}
-				}
-			}	
-		}		
+			bronze_install_pantheon = yes
+		}
 
 		c:CHI = {
 			china_set_up = yes
@@ -3401,6 +3380,22 @@ on_character_estate_change = {
 #root = country, scope:old_religion = old religion
 on_religion_changed = {
 	effect = {
+		# Only remove patrons of the former state cult. Hindu branches manage their own gods.
+		scope:old_religion ?= {
+			if = {
+				limit = { this != religion:hindu this != root.religion }
+				every_god_in_religion = {
+					save_scope_as = bronze_departing_patron
+					root = {
+						if = {
+							limit = { any_current_gods = { this = scope:bronze_departing_patron } }
+							remove_god = scope:bronze_departing_patron
+						}
+					}
+				}
+			}
+		}
+		bronze_install_pantheon = yes
 		#get rid of the excommunication if you have any
 		if = {
 			limit = { is_excommunicated = yes }

@@ -1,0 +1,28 @@
+# Country scope. EU5 displays the native pantheon once two gods are active.
+# Local rites have aspects only. Hindu branches already manage their own roster.
+bronze_install_pantheon = {
+	if = {
+		limit = {
+			exists = religion
+			religion != religion:hindu
+		}
+		save_scope_as = bronze_patron_country
+		religion = {
+			every_god_in_religion = {
+				# Keep these gates aligned with 01_bronze_underdeveloped_gods.
+				limit = {
+					OR = { this != god:baal_hammon_guardian current_date >= 710.1.1 }
+					OR = { this != god:aramazd_royal_oath current_date >= 910.1.1 }
+				}
+				save_scope_as = bronze_patron_candidate
+				scope:bronze_patron_country = {
+					if = {
+						limit = { NOT = { any_current_gods = { this = scope:bronze_patron_candidate } } }
+						add_god = scope:bronze_patron_candidate
+					}
+				}
+			}
+		}
+		set_variable = { name = bronze_pantheon_initialized value = 1 }
+	}
+}

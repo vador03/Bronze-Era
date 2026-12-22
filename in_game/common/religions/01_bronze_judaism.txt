@@ -4,6 +4,8 @@ judaism = {
 	group = levantine_religion_group
 
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
 		monthly_legitimacy = 0.1
 		global_clergy_estate_power = 0.1
 		global_pop_conversion_speed_modifier = 0.05

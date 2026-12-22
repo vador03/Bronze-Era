@@ -1,0 +1,36 @@
+on_new_country_formed = {
+	on_actions = { bronze_pantheon_setup }
+}
+
+on_released_country = {
+	on_actions = { bronze_pantheon_setup }
+}
+
+bronze_pantheon_setup = {
+	effect = { bronze_install_pantheon = yes }
+}
+
+# Backfill old saves once. Only the two dated cults need a later check.
+yearly_country_pulse = {
+	on_actions = { bronze_pantheon_backfill }
+}
+
+bronze_pantheon_backfill = {
+	trigger = {
+		religion != religion:hindu
+		OR = {
+			NOT = { has_variable = bronze_pantheon_initialized }
+			AND = {
+				religion = religion:punic
+				current_date >= 710.1.1
+				NOT = { any_current_gods = { this = god:baal_hammon_guardian } }
+			}
+			AND = {
+				religion = religion:armenian_pagan
+				current_date >= 910.1.1
+				NOT = { any_current_gods = { this = god:aramazd_royal_oath } }
+			}
+		}
+	}
+	effect = { bronze_install_pantheon = yes }
+}

@@ -1,0 +1,841 @@
+# One patron or local rite per aspect slot. These modest bonuses stack with the pantheon.
+
+worship_ra_sun_disk = {
+	icon = religious_aspect_folk_yellow
+	religion = kemetic
+	modifier = { monthly_legitimacy = 0.03 }
+}
+
+worship_amun_hidden_wind = {
+	icon = religious_aspect_folk_blue
+	religion = kemetic
+	modifier = { global_clergy_estate_power = 0.05 }
+}
+
+worship_enlil_great_mountain = {
+	icon = religious_aspect_folk_blue
+	religion = mesopotamian
+	modifier = { global_monthly_control = 0.001 }
+}
+
+worship_ishtar_evening_star = {
+	icon = religious_aspect_folk_pink
+	religion = babylonian
+	modifier = { global_population_growth = 0.0001 }
+}
+
+worship_ashur_winged_lord = {
+	icon = religious_aspect_folk_red
+	religion = assyrian
+	modifier = { army_heavy_infantry_power = 0.03 }
+}
+
+worship_teshub_storm_lord = {
+	icon = religious_aspect_folk_blue
+	religion = hittite
+	modifier = { global_defensive = 0.05 }
+}
+
+worship_baal_storm_rider = {
+	icon = religious_aspect_folk_blue
+	religion = canaanite
+	modifier = { global_monthly_food_modifier = 0.03 }
+}
+
+worship_melqart_harbor_lord = {
+	icon = religious_aspect_folk_dark_blue
+	religion = phoenician
+	modifier = { global_maritime_presence_modifier = 0.05 }
+}
+
+worship_potnia_labyrinth = {
+	icon = religious_aspect_folk_green
+	religion = minoan
+	modifier = { global_monthly_food_modifier = 0.03 }
+}
+
+worship_poseidon_wanax = {
+	icon = religious_aspect_folk_dark_blue
+	religion = hellenic
+	modifier = { army_heavy_infantry_power = 0.03 }
+}
+
+worship_tinia_sky_judge = {
+	icon = religious_aspect_folk_blue
+	religion = etruscan
+	modifier = { global_max_literacy = 2 }
+}
+
+worship_indra_thunderer = {
+	icon = religious_aspect_folk_red
+	religion = vedic
+	modifier = { army_light_infantry_power = 0.03 }
+}
+
+worship_tabiti_hearth = {
+	icon = religious_aspect_folk_red
+	religion = scythian_pagan
+	modifier = { army_light_cavalry_power = 0.03 }
+}
+
+worship_tanit_sea_star = {
+	icon = religious_aspect_folk_pink
+	religion = sea_peoples_cult
+	modifier = { naval_morale_attrition_cost = -0.001 }
+}
+
+worship_baal_hammon_guardian = {
+	icon = religious_aspect_folk_yellow
+	religion = punic
+	visible = { current_date >= 710.1.1 }
+	modifier = { monthly_legitimacy = 0.02 }
+}
+
+worship_aramazd_royal_oath = {
+	icon = religious_aspect_folk_blue
+	religion = armenian_pagan
+	visible = { current_date >= 910.1.1 }
+	modifier = { monthly_legitimacy = 0.02 }
+}
+
+worship_be_patron_hapi = {
+	icon = religious_aspect_folk_green
+	religion = kemetic
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_ptah = {
+	icon = religious_aspect_folk_orange
+	religion = kemetic
+	modifier = { global_construction_speed = 0.03 }
+}
+
+worship_be_patron_shamash = {
+	icon = religious_aspect_folk_yellow
+	religion = mesopotamian
+	religion = assyrian
+	modifier = { global_max_control = 0.01 }
+}
+
+worship_be_patron_ea = {
+	icon = religious_aspect_folk_brown
+	religion = mesopotamian
+	religion = dilmunite
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+worship_be_patron_adad = {
+	icon = religious_aspect_folk_green
+	religion = assyrian
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_marduk = {
+	icon = religious_aspect_folk_purple
+	religion = babylonian
+	modifier = { monthly_legitimacy = 0.02 }
+}
+
+worship_be_patron_nabu = {
+	icon = religious_aspect_folk_purple
+	religion = babylonian
+	modifier = { country_cabinet_efficiency = 0.02 }
+}
+
+worship_be_patron_enki = {
+	icon = religious_aspect_folk_orange
+	religion = sumerian
+	modifier = { global_construction_speed = 0.03 }
+}
+
+worship_be_patron_inanna = {
+	icon = religious_aspect_folk_red
+	religion = sumerian
+	modifier = { prestige_from_land_battle = 0.04 }
+}
+
+worship_be_patron_utu = {
+	icon = religious_aspect_folk_yellow
+	religion = sumerian
+	modifier = { global_max_control = 0.01 }
+}
+
+worship_be_patron_arinna = {
+	icon = religious_aspect_folk_yellow
+	religion = hittite
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_shaushka = {
+	icon = religious_aspect_folk_red
+	religion = hittite
+	modifier = { prestige_from_land_battle = 0.04 }
+}
+
+worship_be_patron_tarhunza = {
+	icon = religious_aspect_folk_green
+	religion = luwian
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_tiyaz = {
+	icon = religious_aspect_folk_white
+	religion = luwian
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_runtiya = {
+	icon = religious_aspect_folk_green
+	religion = luwian
+	modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+worship_be_patron_el = {
+	icon = religious_aspect_folk_purple
+	religion = canaanite
+	modifier = { country_cabinet_efficiency = 0.02 }
+}
+
+worship_be_patron_athirat = {
+	icon = religious_aspect_folk_white
+	religion = canaanite
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_lady_byblos = {
+	icon = religious_aspect_folk_purple
+	religion = phoenician
+	modifier = { global_trade_center_power = 0.03 }
+}
+
+worship_be_patron_astarte = {
+	icon = religious_aspect_folk_blue
+	religion = phoenician
+	modifier = { global_trade_protection_factor = 0.04 }
+}
+
+worship_be_patron_western_harbour = {
+	icon = religious_aspect_folk_blue
+	religion = punic
+	modifier = { global_trade_protection_factor = 0.04 }
+}
+
+worship_be_patron_carthage_founders = {
+	icon = religious_aspect_folk_yellow
+	religion = punic
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_baal_ugarit = {
+	icon = religious_aspect_folk_green
+	religion = ugaritic
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_anat = {
+	icon = religious_aspect_folk_red
+	religion = ugaritic
+	modifier = { land_morale_modifier = 0.02 }
+}
+
+worship_be_patron_kothar = {
+	icon = religious_aspect_folk_orange
+	religion = ugaritic
+	modifier = { global_construction_speed = 0.03 }
+}
+
+worship_be_patron_desert_well = {
+	icon = religious_aspect_folk_yellow
+	religion = arabian_pagan
+	religion = berber_pagan
+	religion = garamantian
+	modifier = { global_pop_food_consumption = -0.02 }
+}
+
+be_local_rite_desert_well = {
+	icon = religious_aspect_folk_yellow
+	religion = cushitic_rites
+	modifier = { global_pop_food_consumption = -0.02 }
+}
+
+worship_be_patron_caravan_star = {
+	icon = religious_aspect_folk_brown
+	religion = arabian_pagan
+	modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+worship_be_patron_enzak = {
+	icon = religious_aspect_folk_purple
+	religion = dilmunite
+	modifier = { global_trade_center_power = 0.03 }
+}
+
+worship_be_patron_almaqah = {
+	icon = religious_aspect_folk_yellow
+	religion = sabaean
+	modifier = { global_max_control = 0.01 }
+}
+
+worship_be_patron_athtar = {
+	icon = religious_aspect_folk_green
+	religion = sabaean
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_inshushinak = {
+	icon = religious_aspect_folk_brown
+	religion = elamite
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_napirisha = {
+	icon = religious_aspect_folk_brown
+	religion = elamite
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+worship_be_patron_kiririsha = {
+	icon = religious_aspect_folk_white
+	religion = elamite
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_mithra = {
+	icon = religious_aspect_folk_yellow
+	religion = iranic
+	modifier = { global_max_control = 0.01 }
+}
+
+worship_be_patron_waters = {
+	icon = religious_aspect_folk_green
+	religion = iranic
+	religion = naga
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_oasis_fire = {
+	icon = religious_aspect_folk_white
+	religion = margian
+	religion = garamantian
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_canal = {
+	icon = religious_aspect_folk_green
+	religion = margian
+	religion = khmer_rites
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_forge = {
+	icon = religious_aspect_folk_orange
+	religion = kartvelian_pagan
+	religion = dacian_pagan
+	religion = tartessian
+	religion = britannic_pagan
+	modifier = { global_copper_output_modifier = 0.05 }
+}
+
+be_local_rite_forge = {
+	icon = religious_aspect_folk_orange
+	religion = karasuk_rites
+	modifier = { global_copper_output_modifier = 0.05 }
+}
+
+worship_be_patron_grove = {
+	icon = religious_aspect_folk_yellow
+	religion = kartvelian_pagan
+	religion = gaulish_pagan
+	religion = nordic_pagan
+	modifier = { global_beeswax_output_modifier = 0.05 }
+}
+
+worship_be_patron_haldi = {
+	icon = religious_aspect_folk_brown
+	religion = urartian
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_teisheba = {
+	icon = religious_aspect_folk_green
+	religion = urartian
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_shivini = {
+	icon = religious_aspect_folk_pink
+	religion = urartian
+	modifier = { monthly_prestige = 0.01 }
+}
+
+worship_be_patron_high_fire = {
+	icon = religious_aspect_folk_yellow
+	religion = armenian_pagan
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_pass = {
+	icon = religious_aspect_folk_brown
+	religion = armenian_pagan
+	religion = caucasian_pagan
+	modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+worship_be_patron_spring = {
+	icon = religious_aspect_folk_brown
+	religion = caucasian_pagan
+	religion = thracian_pagan
+	religion = iberian_pagan
+	religion = andean_rites
+	religion = Lankan
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_local_rite_spring = {
+	icon = religious_aspect_folk_brown
+	religion = khoisan_rites
+	religion = dreaming_ways
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+worship_be_patron_sky = {
+	icon = religious_aspect_folk_red
+	religion = steppe_pagan
+	religion = saka_pagan
+	modifier = { army_light_cavalry_power = 0.02 }
+}
+
+worship_be_patron_hearth = {
+	icon = religious_aspect_folk_white
+	religion = steppe_pagan
+	religion = bilozerka_rites
+	religion = italic_pagan
+	religion = baltic_pagan
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_local_rite_hearth = {
+	icon = religious_aspect_folk_white
+	religion = yukaghir_shamanism
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_dawn = {
+	icon = religious_aspect_folk_brown
+	religion = saka_pagan
+	modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+worship_be_patron_papaios = {
+	icon = religious_aspect_folk_yellow
+	religion = scythian_pagan
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_api = {
+	icon = religious_aspect_folk_green
+	religion = scythian_pagan
+	modifier = { global_livestock_output_modifier = 0.05 }
+}
+
+worship_be_patron_herd = {
+	icon = religious_aspect_folk_green
+	religion = bilozerka_rites
+	religion = lusitanian_pagan
+	modifier = { global_livestock_output_modifier = 0.05 }
+}
+
+be_local_rite_herd = {
+	icon = religious_aspect_folk_green
+	religion = cushitic_rites
+	religion = chukchi_shamanism
+	modifier = { global_livestock_output_modifier = 0.05 }
+}
+
+worship_be_patron_peak = {
+	icon = religious_aspect_folk_brown
+	religion = minoan
+	religion = dacian_pagan
+	religion = andean_rites
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_cave = {
+	icon = religious_aspect_folk_pink
+	religion = minoan
+	religion = iberian_pagan
+	modifier = { skill_of_new_artists = 0.03 }
+}
+
+worship_be_patron_zeus = {
+	icon = religious_aspect_folk_yellow
+	religion = hellenic
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_athena = {
+	icon = religious_aspect_folk_brown
+	religion = hellenic
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_hera = {
+	icon = religious_aspect_folk_white
+	religion = hellenic
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_rider = {
+	icon = religious_aspect_folk_red
+	religion = thracian_pagan
+	modifier = { global_horses_output_modifier = 0.05 }
+}
+
+worship_be_patron_ridge = {
+	icon = religious_aspect_folk_brown
+	religion = illyrian_pagan
+	religion = lusitanian_pagan
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_tide = {
+	icon = religious_aspect_folk_blue
+	religion = illyrian_pagan
+	religion = britannic_pagan
+	religion = austronesian_rites
+	modifier = { global_fish_output_modifier = 0.05 }
+}
+
+worship_be_patron_father_sky = {
+	icon = religious_aspect_folk_purple
+	religion = italic_pagan
+	modifier = { monthly_legitimacy = 0.02 }
+}
+
+worship_be_patron_uni = {
+	icon = religious_aspect_folk_yellow
+	religion = etruscan
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_menrva = {
+	icon = religious_aspect_folk_pink
+	religion = etruscan
+	modifier = { skill_of_new_artists = 0.03 }
+}
+
+worship_be_patron_well = {
+	icon = religious_aspect_folk_brown
+	religion = nuragic
+	religion = harappan
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+worship_be_patron_ancestors = {
+	icon = religious_aspect_folk_white
+	religion = nuragic
+	religion = shang_rites
+	religion = zhou_rites
+	religion = khmer_rites
+	religion = wu_religion
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+be_local_rite_ancestors = {
+	icon = religious_aspect_folk_white
+	religion = mumun_rites
+	religion = nilo_saharan_rites
+	religion = mande_rites
+	religion = bantu_rites
+	religion = zapotec_rites
+	religion = arawak_rites
+	religion = papuan_rites
+	religion = a_fat_roog_religion
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_estuary = {
+	icon = religious_aspect_folk_purple
+	religion = tartessian
+	modifier = { global_trade_center_power = 0.03 }
+}
+
+be_local_rite_estuary = {
+	icon = religious_aspect_folk_purple
+	religion = baiyue_rites
+	modifier = { global_trade_center_power = 0.03 }
+}
+
+worship_be_patron_ford = {
+	icon = religious_aspect_folk_orange
+	religion = gaulish_pagan
+	modifier = { selling_efficiency = 0.02 }
+}
+
+be_local_rite_ford = {
+	icon = religious_aspect_folk_orange
+	religion = mande_rites
+	modifier = { selling_efficiency = 0.02 }
+}
+
+worship_be_patron_sun_ship = {
+	icon = religious_aspect_folk_dark_blue
+	religion = nordic_pagan
+	religion = norse
+	modifier = { global_maritime_presence_modifier = 0.04 }
+}
+
+worship_be_patron_oak = {
+	icon = religious_aspect_folk_red
+	religion = baltic_pagan
+	religion = Germanic_pagan
+	modifier = { land_morale_modifier = 0.02 }
+}
+
+worship_be_patron_lake = {
+	icon = religious_aspect_folk_blue
+	religion = finnic_pagan
+	modifier = { global_fish_output_modifier = 0.05 }
+}
+
+worship_be_patron_hunt = {
+	icon = religious_aspect_folk_green
+	religion = finnic_pagan
+	modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+be_local_rite_hunt = {
+	icon = religious_aspect_folk_green
+	religion = khoisan_rites
+	religion = woodland_rites
+	religion = saqqaq_rites
+	modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+worship_be_patron_agni = {
+	icon = religious_aspect_folk_yellow
+	religion = vedic
+	modifier = { tolerance_own = 0.25 }
+}
+
+worship_be_patron_varuna = {
+	icon = religious_aspect_folk_white
+	religion = vedic
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_village = {
+	icon = religious_aspect_folk_brown
+	religion = dravidian_folk
+	religion = Lankan
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_rain = {
+	icon = religious_aspect_folk_green
+	religion = dravidian_folk
+	religion = olmec_rites
+	religion = mayan_rites
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_local_rite_rain = {
+	icon = religious_aspect_folk_green
+	religion = puebloan_rites
+	religion = a_fat_roog_religion
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+worship_be_patron_seal = {
+	icon = religious_aspect_folk_purple
+	religion = harappan
+	modifier = { global_trade_center_power = 0.03 }
+}
+
+worship_be_patron_high_sun = {
+	icon = religious_aspect_folk_brown
+	religion = berber_pagan
+	modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+worship_be_patron_amun_nile = {
+	icon = religious_aspect_folk_purple
+	religion = nubian
+	modifier = { monthly_legitimacy = 0.02 }
+}
+
+worship_be_patron_cataract = {
+	icon = religious_aspect_folk_blue
+	religion = nubian
+	modifier = { global_trade_protection_factor = 0.04 }
+}
+
+worship_be_patron_prow = {
+	icon = religious_aspect_folk_dark_blue
+	religion = sea_peoples_cult
+	modifier = { ship_build_speed = 0.04 }
+}
+
+worship_be_patron_tempest = {
+	icon = religious_aspect_folk_blue
+	religion = sea_peoples_cult
+	religion = norse
+	modifier = { global_trade_protection_factor = 0.04 }
+}
+
+worship_be_patron_di = {
+	icon = religious_aspect_folk_purple
+	religion = shang_rites
+	modifier = { monthly_legitimacy = 0.02 }
+}
+
+worship_be_patron_river = {
+	icon = religious_aspect_folk_blue
+	religion = shang_rites
+	religion = wu_religion
+	modifier = { global_fish_output_modifier = 0.05 }
+}
+
+be_local_rite_river = {
+	icon = religious_aspect_folk_blue
+	religion = nilo_saharan_rites
+	religion = tupi_rites
+	modifier = { global_fish_output_modifier = 0.05 }
+}
+
+worship_be_patron_heaven = {
+	icon = religious_aspect_folk_yellow
+	religion = zhou_rites
+	modifier = { global_max_control = 0.01 }
+}
+
+worship_be_patron_sacred_tree = {
+	icon = religious_aspect_folk_pink
+	religion = sanxingdui_rites
+	modifier = { skill_of_new_artists = 0.03 }
+}
+
+worship_be_patron_sun_bird = {
+	icon = religious_aspect_folk_pink
+	religion = sanxingdui_rites
+	modifier = { monthly_prestige = 0.01 }
+}
+
+be_local_rite_rice = {
+	icon = religious_aspect_folk_brown
+	religion = baiyue_rites
+	religion = austroasiatic_rites
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+worship_be_patron_coast = {
+	icon = religious_aspect_folk_blue
+	religion = jomon_rites
+	modifier = { global_fish_output_modifier = 0.05 }
+}
+
+be_local_rite_coast = {
+	icon = religious_aspect_folk_blue
+	religion = saqqaq_rites
+	religion = Formosan_Paganism
+	religion = chukchi_shamanism
+	modifier = { global_fish_output_modifier = 0.05 }
+}
+
+worship_be_patron_forest = {
+	icon = religious_aspect_folk_green
+	religion = jomon_rites
+	modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+be_local_rite_forest = {
+	icon = religious_aspect_folk_green
+	religion = austroasiatic_rites
+	religion = bantu_rites
+	religion = tupi_rites
+	religion = yukaghir_shamanism
+	modifier = { global_wild_game_output_modifier = 0.05 }
+}
+
+be_local_rite_millet = {
+	icon = religious_aspect_folk_brown
+	religion = mumun_rites
+	religion = Formosan_Paganism
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+worship_be_patron_navigator = {
+	icon = religious_aspect_folk_dark_blue
+	religion = austronesian_rites
+	religion = lapita_rites
+	modifier = { global_maritime_presence_modifier = 0.04 }
+}
+
+be_local_rite_navigator = {
+	icon = religious_aspect_folk_dark_blue
+	religion = puntite_rites
+	religion = arawak_rites
+	modifier = { global_maritime_presence_modifier = 0.04 }
+}
+
+be_local_rite_pasture = {
+	icon = religious_aspect_folk_green
+	religion = karasuk_rites
+	modifier = { global_livestock_output_modifier = 0.05 }
+}
+
+be_local_rite_incense = {
+	icon = religious_aspect_folk_purple
+	religion = puntite_rites
+	modifier = { global_trade_center_power = 0.03 }
+}
+
+worship_be_patron_maize = {
+	icon = religious_aspect_folk_brown
+	religion = olmec_rites
+	religion = mayan_rites
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_local_rite_maize = {
+	icon = religious_aspect_folk_brown
+	religion = zapotec_rites
+	religion = puebloan_rites
+	modifier = { global_food_capacity_modifier = 0.04 }
+}
+
+be_local_rite_mound = {
+	icon = religious_aspect_folk_white
+	religion = woodland_rites
+	modifier = { stability_cost_efficiency = 0.02 }
+}
+
+worship_be_patron_kiln = {
+	icon = religious_aspect_folk_pink
+	religion = lapita_rites
+	modifier = { skill_of_new_artists = 0.03 }
+}
+
+be_local_rite_garden = {
+	icon = religious_aspect_folk_green
+	religion = papuan_rites
+	modifier = { global_monthly_food_modifier = 0.02 }
+}
+
+be_local_rite_paths = {
+	icon = religious_aspect_folk_brown
+	religion = dreaming_ways
+	modifier = { movement_speed_if_no_road = 0.02 }
+}
+
+worship_be_patron_cobra = {
+	icon = religious_aspect_folk_brown
+	religion = naga
+	modifier = { global_defensive = 0.03 }
+}
+
+worship_be_patron_assembly = {
+	icon = religious_aspect_folk_purple
+	religion = Germanic_pagan
+	modifier = { country_cabinet_efficiency = 0.02 }
+}

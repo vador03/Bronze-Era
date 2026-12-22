@@ -11,6 +11,8 @@ hindu = {
 	}
 
 	definition_modifier = {
+		any_pop_can_be_slave = yes
+		allow_rgo_slave_demand = yes
 		tolerance_heathen = 1
 		tolerance_own = 1
 		number_of_allowed_religious_figures = 1
