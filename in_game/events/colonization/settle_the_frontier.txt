@@ -1,4 +1,4 @@
-﻿namespace = settle_the_frontier
+namespace = settle_the_frontier
 
 #The Expansion into [target.GetNameWithNoTooltip]
 settle_the_frontier.1 = {
