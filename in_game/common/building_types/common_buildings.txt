@@ -43,7 +43,7 @@ bridge_infrastructure = {
 	max_levels = 1
 	forbidden_for_estates = yes
 	
-	employment_size = bronze_generic_peasant_building_employment
+	employment_size = 0.2 # 200 laborers; upgrades in 00_bronze_bridges.txt
 	
 	category = infrastructure_category
 
@@ -60,8 +60,8 @@ bridge_infrastructure = {
 	allow = { }	
 	
 	modifier = {
-		local_distance_from_capital_speed_propagation = 0.1
-		movement_cost = -0.1
+		local_distance_from_capital_speed_propagation = 0.09
+		movement_cost = -0.09
 	}
 	
 	possible_production_methods = {

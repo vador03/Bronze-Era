@@ -1,0 +1,11 @@
+﻿l_english:
+ bronze_bridge_tier_2: "Reinforced Timber Bridge"
+ bronze_bridge_tier_2_desc: "Larger beams and cross-bracing let loaded carts cross the river without unloading at the bank."
+ bronze_bridge_tier_3: "Pile Bridge"
+ bronze_bridge_tier_3_desc: "Rows of driven piles carry a wider deck, giving pack trains a steadier route to market."
+ bronze_bridge_tier_4: "Stone-Pier Bridge"
+ bronze_bridge_tier_4_desc: "Stone piers carry the timber spans above the current. Crews can replace a damaged span without rebuilding the foundations."
+ bronze_bridge_tier_5: "Masonry Arch Bridge"
+ bronze_bridge_tier_5_desc: "Stone arches carry heavy loads across the river and leave room for the floodwaters below."
+ bronze_bridge_tier_6: "Paved Arched Bridge"
+ bronze_bridge_tier_6_desc: "A paved deck and raised approaches join the roads on both banks, keeping merchants and messengers moving after heavy rain."

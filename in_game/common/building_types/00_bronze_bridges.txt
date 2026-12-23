@@ -1,0 +1,162 @@
+# Each age replaces the previous crossing via the vanilla building upgrade chain.
+# Bonuses are totals, not increments. Employment is in thousands (0.2 = 200).
+
+bronze_bridge_tier_2 = {
+	icon = bridge_infrastructure
+	audio_tier = 2
+	obsolete = bridge_infrastructure
+	is_foreign = no
+	pop_type = laborers
+	employment_size = 0.2
+	max_levels = 1
+	forbidden_for_estates = yes
+	category = infrastructure_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	country_potential = {
+		current_age_or_later = { age = age_2_renaissance }
+	}
+	location_potential = { has_river = yes }
+
+	build_time = infrastructure_build_time
+	construction_demand = bridge_construction
+	possible_production_methods = { bridge_maintenance }
+
+	modifier = {
+		local_distance_from_capital_speed_propagation = 0.10
+		movement_cost = -0.10
+		local_market_access = 0.005
+	}
+}
+
+bronze_bridge_tier_3 = {
+	icon = bridge_infrastructure
+	audio_tier = 3
+	obsolete = bronze_bridge_tier_2
+	is_foreign = no
+	pop_type = laborers
+	employment_size = 0.2
+	max_levels = 1
+	forbidden_for_estates = yes
+	category = infrastructure_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	country_potential = {
+		current_age_or_later = { age = age_3_discovery }
+	}
+	location_potential = { has_river = yes }
+
+	build_time = infrastructure_build_time
+	construction_demand = bridge_construction
+	possible_production_methods = { bridge_maintenance }
+
+	modifier = {
+		local_distance_from_capital_speed_propagation = 0.11
+		movement_cost = -0.11
+		local_market_access = 0.010
+	}
+}
+
+bronze_bridge_tier_4 = {
+	icon = bridge_infrastructure
+	audio_tier = 4
+	obsolete = bronze_bridge_tier_3
+	is_foreign = no
+	pop_type = laborers
+	employment_size = 0.2
+	max_levels = 1
+	forbidden_for_estates = yes
+	category = infrastructure_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	country_potential = {
+		current_age_or_later = { age = age_4_reformation }
+	}
+	location_potential = { has_river = yes }
+
+	build_time = infrastructure_build_time
+	construction_demand = bridge_construction
+	possible_production_methods = { bridge_maintenance }
+
+	modifier = {
+		local_distance_from_capital_speed_propagation = 0.12
+		movement_cost = -0.12
+		local_market_access = 0.015
+	}
+}
+
+bronze_bridge_tier_5 = {
+	icon = bridge_infrastructure
+	audio_tier = 5
+	obsolete = bronze_bridge_tier_4
+	is_foreign = no
+	pop_type = laborers
+	employment_size = 0.2
+	max_levels = 1
+	forbidden_for_estates = yes
+	category = infrastructure_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	country_potential = {
+		current_age_or_later = { age = age_5_absolutism }
+	}
+	location_potential = { has_river = yes }
+
+	build_time = infrastructure_build_time
+	construction_demand = bridge_construction
+	possible_production_methods = { bridge_maintenance }
+
+	modifier = {
+		local_distance_from_capital_speed_propagation = 0.13
+		movement_cost = -0.13
+		local_market_access = 0.020
+	}
+}
+
+bronze_bridge_tier_6 = {
+	icon = bridge_infrastructure
+	audio_tier = 6
+	obsolete = bronze_bridge_tier_5
+	is_foreign = no
+	pop_type = laborers
+	employment_size = 0.2
+	max_levels = 1
+	forbidden_for_estates = yes
+	category = infrastructure_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	country_potential = {
+		current_age_or_later = { age = age_6_revolutions }
+	}
+	location_potential = { has_river = yes }
+
+	build_time = infrastructure_build_time
+	construction_demand = bridge_construction
+	possible_production_methods = { bridge_maintenance }
+
+	modifier = {
+		local_distance_from_capital_speed_propagation = 0.14
+		movement_cost = -0.14
+		local_market_access = 0.025
+	}
+}
