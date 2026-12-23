@@ -1,7 +1,7 @@
 ﻿{
 	"name":	"Bronze Era ",
 	"id":	"vador03.bronzeage.test",
-	"version":	"2.4.3",
+	"version":	"2.8.0",
 	"supported_game_version":	"1.4.10",
 	"short_description":	"Bronze Age   Date",
 	"tags":	["Events", "Historical", "Map"],
