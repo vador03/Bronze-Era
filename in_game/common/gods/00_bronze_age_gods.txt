@@ -113,7 +113,7 @@ potnia_labyrinth = {
 	}
 
 	country_modifier = {
-		global_monthly_food_modifier = 0.03
+		global_monthly_food_modifier = 0.04
 	}
 }
 
@@ -165,7 +165,7 @@ tabiti_hearth = {
 	}
 
 	country_modifier = {
-		army_light_cavalry_power = 0.03
+		army_light_cavalry_power = 0.05
 	}
 }
 
@@ -178,7 +178,7 @@ tanit_sea_star = {
 	}
 
 	country_modifier = {
-		naval_morale_attrition_cost = -0.001
+		naval_morale_attrition_cost = -0.05
 	}
 }
 
