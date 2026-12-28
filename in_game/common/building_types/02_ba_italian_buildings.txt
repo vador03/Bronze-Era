@@ -1,0 +1,953 @@
+# Antique civic and military buildings adapted from Rome_reborn.
+ba_roman_castrum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_roman_castrum } } }
+	}
+	modifier = {
+		local_manpower_modifier = 0.10 can_recruit_regiment_in_this_location = yes
+	}
+	price = 250
+	possible_production_methods = {
+		early_soldier_building_maintenance
+	}
+}
+
+ba_roman_castellum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_defensive = 0.10
+	}
+	price = 100
+	possible_production_methods = {
+		basic_castle_maintenance
+	}
+}
+
+ba_roman_forum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = { NOT = { has_building = building_type:ba_forum } NOT = { has_building = building_type:ba_public_square } }
+	modifier = {
+		local_trade_center_power = 0.08
+	}
+	price = 180
+	possible_production_methods = {
+		market_center_building_maintenance
+	}
+}
+
+ba_roman_templum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	employment_size = 0.5
+	category = religious_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_unrest = -0.025
+	}
+	price = 180
+	possible_production_methods = {
+		temple_maintenance
+	}
+}
+
+ba_roman_horrea = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 2
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_food_production_mult = 0.08
+	}
+	price = 120
+	possible_production_methods = {
+		warehouse_maintenance
+	}
+}
+
+ba_roman_navalia = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		is_port = yes
+	}
+	modifier = {
+		local_ship_build_speed = 0.05 local_sailors_modifier = 0.05
+	}
+	price = 220
+	possible_production_methods = {
+		port_building_maintenance
+	}
+}
+
+ba_roman_mansio = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		has_road_to_capital = yes
+	}
+	modifier = {
+		local_max_control = 0.025
+	}
+	price = 80
+	possible_production_methods = {
+		warehouse_maintenance
+	}
+}
+
+ba_roman_limes = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		any_neighbor_location = { NOT = { owner ?= scope:actor } }
+	}
+	modifier = {
+		local_defensive = 0.10
+	}
+	price = 220
+	possible_production_methods = {
+		basic_castle_maintenance
+	}
+}
+
+ba_roman_colonia = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_migration_attraction = 0.10
+	}
+	price = 250
+	possible_production_methods = {
+		early_soldier_building_maintenance
+	}
+}
+
+ba_roman_schola = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	employment_size = 0.5
+	category = religious_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_pop_assimilation_speed_modifier = 0.10
+	}
+	price = 100
+	possible_production_methods = {
+		library_maintenance
+	}
+}
+
+ba_roman_curia = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = nobles
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		is_capital = yes country_has_no_other_copy_of_building = { type = ba_roman_curia }
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+	price = 250
+	possible_production_methods = {
+		urban_parliament_seat_maintenance
+	}
+}
+
+ba_roman_moneta = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_roman_moneta } } }
+	}
+	modifier = {
+		local_production_efficiency = 0.05
+	}
+	price = 250
+	possible_production_methods = {
+		mint_maintenance
+	}
+}
+
+ba_roman_praetorium = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = nobles
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_roman_praetorium } } }
+	}
+	modifier = {
+		local_max_control = 0.10
+	}
+	price = 180
+	possible_production_methods = {
+		early_capital_building_maintenance
+	}
+}
+
+ba_roman_thermae = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_unrest = -0.05
+	}
+	price = 200
+	possible_production_methods = {
+		aqueduct_system_maintenance
+	}
+}
+
+ba_roman_aquaeductus = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_population_capacity_modifier = 0.10
+	}
+	price = 300
+	possible_production_methods = {
+		aqueduct_system_maintenance
+	}
+}
+
+ba_roman_amphitheatrum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_unrest = -0.05
+	}
+	price = 300
+	possible_production_methods = {
+		theater_maintenance
+	}
+}
+
+ba_roman_circus = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		country_has_no_other_copy_of_building = { type = ba_roman_circus }
+	}
+	modifier = {
+		local_migration_attraction = 0.15
+	}
+	price = 600
+	possible_production_methods = {
+		hippodrome_maintenance
+	}
+}
+
+ba_roman_fabrica = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = weapons_industry_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_production_efficiency = 0.03
+	}
+	price = 200
+	unique_production_methods = {
+		ba_roman_fabrica_workshop = {
+			icon_type = goods
+			icon = weaponry
+			iron = 0.10 tools = 0.08 lumber = 0.12
+			produced = weaponry
+			output = 0.30
+			category = guild_input
+		}
+	}
+}
+
+ba_roman_bibliotheca = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	employment_size = 0.5
+	category = religious_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	modifier = {
+		local_monthly_literacy = 0.01
+	}
+	price = 200
+	possible_production_methods = {
+		library_maintenance
+	}
+}
+
+ba_roman_tabularium = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_roman_tabularium } } }
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+	price = 150
+	possible_production_methods = {
+		early_capital_building_maintenance
+	}
+}
+
+ba_roman_portorium = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		is_port = yes
+	}
+	modifier = {
+		local_trade_center_power = 0.08
+	}
+	price = 150
+	possible_production_methods = {
+		port_authority_maintenance
+	}
+}
+
+ba_etruscan_castrum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_etruscan_castrum } } }
+	}
+	modifier = {
+		local_manpower_modifier = 0.10 can_recruit_regiment_in_this_location = yes
+	}
+	price = 250
+	possible_production_methods = {
+		early_soldier_building_maintenance
+	}
+}
+
+ba_etruscan_castellum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_defensive = 0.10
+	}
+	price = 100
+	possible_production_methods = {
+		basic_castle_maintenance
+	}
+}
+
+ba_etruscan_forum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = { NOT = { has_building = building_type:ba_forum } NOT = { has_building = building_type:ba_public_square } }
+	modifier = {
+		local_trade_center_power = 0.08
+	}
+	price = 180
+	possible_production_methods = {
+		market_center_building_maintenance
+	}
+}
+
+ba_etruscan_templum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	employment_size = 0.5
+	category = religious_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_unrest = -0.025
+	}
+	price = 180
+	possible_production_methods = {
+		temple_maintenance
+	}
+}
+
+ba_etruscan_horrea = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 2
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_food_production_mult = 0.08
+	}
+	price = 120
+	possible_production_methods = {
+		warehouse_maintenance
+	}
+}
+
+ba_etruscan_navalia = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		is_port = yes
+	}
+	modifier = {
+		local_ship_build_speed = 0.05 local_sailors_modifier = 0.05
+	}
+	price = 220
+	possible_production_methods = {
+		port_building_maintenance
+	}
+}
+
+ba_etruscan_mansio = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		has_road_to_capital = yes
+	}
+	modifier = {
+		local_max_control = 0.025
+	}
+	price = 80
+	possible_production_methods = {
+		warehouse_maintenance
+	}
+}
+
+ba_etruscan_limes = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		any_neighbor_location = { NOT = { owner ?= scope:actor } }
+	}
+	modifier = {
+		local_defensive = 0.10
+	}
+	price = 220
+	possible_production_methods = {
+		basic_castle_maintenance
+	}
+}
+
+ba_etruscan_colonia = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = soldiers
+	max_levels = 1
+	employment_size = 0.5
+	category = military_category
+	town = yes city = yes megalopolis = yes
+	rural_settlement = yes
+	build_time = generic_town_build_time
+	construction_demand = early_soldier_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_migration_attraction = 0.10
+	}
+	price = 250
+	possible_production_methods = {
+		early_soldier_building_maintenance
+	}
+}
+
+ba_etruscan_schola = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	employment_size = 0.5
+	category = religious_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_pop_assimilation_speed_modifier = 0.10
+	}
+	price = 100
+	possible_production_methods = {
+		library_maintenance
+	}
+}
+
+ba_etruscan_curia = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = nobles
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		is_capital = yes country_has_no_other_copy_of_building = { type = ba_etruscan_curia }
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+	price = 250
+	possible_production_methods = {
+		urban_parliament_seat_maintenance
+	}
+}
+
+ba_etruscan_moneta = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_etruscan_moneta } } }
+	}
+	modifier = {
+		local_production_efficiency = 0.05
+	}
+	price = 250
+	possible_production_methods = {
+		mint_maintenance
+	}
+}
+
+ba_etruscan_praetorium = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = nobles
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_etruscan_praetorium } } }
+	}
+	modifier = {
+		local_max_control = 0.10
+	}
+	price = 180
+	possible_production_methods = {
+		early_capital_building_maintenance
+	}
+}
+
+ba_etruscan_thermae = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_unrest = -0.05
+	}
+	price = 200
+	possible_production_methods = {
+		aqueduct_system_maintenance
+	}
+}
+
+ba_etruscan_aquaeductus = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = laborers
+	max_levels = 1
+	employment_size = 0.5
+	category = infrastructure_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_population_capacity_modifier = 0.10
+	}
+	price = 300
+	possible_production_methods = {
+		aqueduct_system_maintenance
+	}
+}
+
+ba_etruscan_amphitheatrum = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_unrest = -0.05
+	}
+	price = 300
+	possible_production_methods = {
+		theater_maintenance
+	}
+}
+
+ba_etruscan_circus = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		country_has_no_other_copy_of_building = { type = ba_etruscan_circus }
+	}
+	modifier = {
+		local_migration_attraction = 0.15
+	}
+	price = 600
+	possible_production_methods = {
+		hippodrome_maintenance
+	}
+}
+
+ba_etruscan_fabrica = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = weapons_industry_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_production_efficiency = 0.03
+	}
+	price = 200
+	unique_production_methods = {
+		ba_etruscan_fabrica_workshop = {
+			icon_type = goods
+			icon = weaponry
+			iron = 0.10 tools = 0.08 lumber = 0.12
+			produced = weaponry
+			output = 0.30
+			category = guild_input
+		}
+	}
+}
+
+ba_etruscan_bibliotheca = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = clergy
+	max_levels = 1
+	employment_size = 0.5
+	category = religious_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	modifier = {
+		local_monthly_literacy = 0.01
+	}
+	price = 200
+	possible_production_methods = {
+		library_maintenance
+	}
+}
+
+ba_etruscan_tabularium = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		province = { NOT = { any_location_in_province = { has_building = building_type:ba_etruscan_tabularium } } }
+	}
+	modifier = {
+		local_max_control = 0.05
+	}
+	price = 150
+	possible_production_methods = {
+		early_capital_building_maintenance
+	}
+}
+
+ba_etruscan_portorium = {
+	audio_tier = 2
+	is_foreign = no
+	pop_type = burghers
+	max_levels = 1
+	employment_size = 0.5
+	category = government_category
+	town = yes city = yes megalopolis = yes
+	build_time = generic_town_build_time
+	construction_demand = town_building_construction
+	country_potential = { primary_culture = culture:etruscan }
+	allow = {
+		is_port = yes
+	}
+	modifier = {
+		local_trade_center_power = 0.08
+	}
+	price = 150
+	possible_production_methods = {
+		port_authority_maintenance
+	}
+}
+
+ba_colosseum = {
+	is_foreign = no
+	pop_type = burghers
+	category = monumental_building_category
+	max_levels = 1
+	employment_size = construction_employment
+	city = yes
+	megalopolis = yes
+	expensive = yes
+	price = 1200
+	build_time = 1440
+	construction_demand = bronze_age_monument_construction
+	country_potential = { primary_culture = culture:latin }
+	allow = {
+		this = location:rome
+		country_has_no_other_copy_of_building = { type = ba_colosseum }
+	}
+	modifier = {
+		local_max_control = 0.30
+		local_population_capacity_modifier = 0.30
+		local_pop_assimilation_speed_modifier = 0.20
+		local_migration_attraction = 0.15
+		local_unrest = -0.10
+	}
+	possible_production_methods = { theater_maintenance }
+}

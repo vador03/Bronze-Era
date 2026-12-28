@@ -1,0 +1,63 @@
+# Italian building traditions for the Hellenistic and Roman ages.
+
+ba_italian_civic_traditions = {
+	age = age_5_absolutism
+	icon = fortified_towns
+	potential = { OR = { culture = culture:latin culture = culture:etruscan } }
+	unlock_building = ba_roman_castrum
+	unlock_building = ba_roman_castellum
+	unlock_building = ba_roman_forum
+	unlock_building = ba_roman_templum
+	unlock_building = ba_roman_horrea
+	unlock_building = ba_roman_navalia
+	unlock_building = ba_roman_mansio
+	unlock_building = ba_roman_limes
+	unlock_building = ba_roman_colonia
+	unlock_building = ba_roman_schola
+	unlock_building = ba_roman_curia
+	unlock_building = ba_roman_moneta
+	unlock_building = ba_etruscan_castrum
+	unlock_building = ba_etruscan_castellum
+	unlock_building = ba_etruscan_forum
+	unlock_building = ba_etruscan_templum
+	unlock_building = ba_etruscan_horrea
+	unlock_building = ba_etruscan_navalia
+	unlock_building = ba_etruscan_mansio
+	unlock_building = ba_etruscan_limes
+	unlock_building = ba_etruscan_colonia
+	unlock_building = ba_etruscan_schola
+	unlock_building = ba_etruscan_curia
+	unlock_building = ba_etruscan_moneta
+}
+
+ba_italian_urbanism = {
+	age = age_6_revolutions
+	icon = renaissance_development
+	potential = { OR = { culture = culture:latin culture = culture:etruscan } }
+	unlock_building = ba_roman_praetorium
+	unlock_building = ba_roman_thermae
+	unlock_building = ba_roman_aquaeductus
+	unlock_building = ba_roman_amphitheatrum
+	unlock_building = ba_roman_circus
+	unlock_building = ba_roman_fabrica
+	unlock_building = ba_roman_bibliotheca
+	unlock_building = ba_roman_tabularium
+	unlock_building = ba_roman_portorium
+	unlock_building = ba_etruscan_praetorium
+	unlock_building = ba_etruscan_thermae
+	unlock_building = ba_etruscan_aquaeductus
+	unlock_building = ba_etruscan_amphitheatrum
+	unlock_building = ba_etruscan_circus
+	unlock_building = ba_etruscan_fabrica
+	unlock_building = ba_etruscan_bibliotheca
+	unlock_building = ba_etruscan_tabularium
+	unlock_building = ba_etruscan_portorium
+}
+
+ba_colosseum_advance = {
+	age = age_6_revolutions
+	icon = renaissance_development
+	requires = ba_italian_urbanism
+	potential = { culture = culture:latin }
+	unlock_building = ba_colosseum
+}
