@@ -1,0 +1,265 @@
+# One fixed opener per scene. Each pool contains three consecutive entries in a shuffled ring.
+
+bronze_start_1 = {
+	tag = "bronze_start_1"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_1.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_2 = {
+	tag = "bronze_start_2"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_2.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_3 = {
+	tag = "bronze_start_3"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_3.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_4 = {
+	tag = "bronze_start_4"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_4.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_5 = {
+	tag = "bronze_start_5"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_5.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_6 = {
+	tag = "bronze_start_6"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_6.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_7 = {
+	tag = "bronze_start_7"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_7.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_8 = {
+	tag = "bronze_start_8"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_8.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_9 = {
+	tag = "bronze_start_9"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_9.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_10 = {
+	tag = "bronze_start_10"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_10.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_11 = {
+	tag = "bronze_start_11"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_11.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_12 = {
+	tag = "bronze_start_12"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_12.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_13 = {
+	tag = "bronze_start_13"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_13.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_14 = {
+	tag = "bronze_start_14"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_14.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_15 = {
+	tag = "bronze_start_15"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_15.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_16 = {
+	tag = "bronze_start_16"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_16.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_17 = {
+	tag = "bronze_start_17"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_17.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_18 = {
+	tag = "bronze_start_18"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_18.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_19 = {
+	tag = "bronze_start_19"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_19.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_20 = {
+	tag = "bronze_start_20"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_20.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_21 = {
+	tag = "bronze_start_21"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_21.dds" priority = 1 weight = 1 }
+}
+
+bronze_start_22 = {
+	tag = "bronze_start_22"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_22.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_1 = {
+	tag = "bronze_pool_1"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_1.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_11.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_4.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_2 = {
+	tag = "bronze_pool_2"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_2.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_15.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_21.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_3 = {
+	tag = "bronze_pool_3"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_3.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_10.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_17.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_4 = {
+	tag = "bronze_pool_4"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_4.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_18.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_8.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_5 = {
+	tag = "bronze_pool_5"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_5.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_14.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_1.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_6 = {
+	tag = "bronze_pool_6"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_6.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_16.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_13.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_7 = {
+	tag = "bronze_pool_7"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_7.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_9.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_12.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_8 = {
+	tag = "bronze_pool_8"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_8.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_22.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_6.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_9 = {
+	tag = "bronze_pool_9"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_9.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_12.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_19.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_10 = {
+	tag = "bronze_pool_10"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_10.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_17.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_20.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_11 = {
+	tag = "bronze_pool_11"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_11.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_4.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_18.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_12 = {
+	tag = "bronze_pool_12"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_12.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_19.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_5.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_13 = {
+	tag = "bronze_pool_13"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_13.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_3.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_10.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_14 = {
+	tag = "bronze_pool_14"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_14.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_1.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_11.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_15 = {
+	tag = "bronze_pool_15"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_15.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_21.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_7.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_16 = {
+	tag = "bronze_pool_16"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_16.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_13.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_3.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_17 = {
+	tag = "bronze_pool_17"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_17.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_20.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_2.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_18 = {
+	tag = "bronze_pool_18"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_18.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_8.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_22.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_19 = {
+	tag = "bronze_pool_19"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_19.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_5.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_14.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_20 = {
+	tag = "bronze_pool_20"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_20.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_2.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_15.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_21 = {
+	tag = "bronze_pool_21"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_21.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_7.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_9.dds" priority = 1 weight = 1 }
+}
+
+bronze_pool_22 = {
+	tag = "bronze_pool_22"
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_22.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_6.dds" priority = 1 weight = 1 }
+	illustration_image = { texture_file = "gfx/loading_screen_assets/00/images/loading_screen_16.dds" priority = 1 weight = 1 }
+}

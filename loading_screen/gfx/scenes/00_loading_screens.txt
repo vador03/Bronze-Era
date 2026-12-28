@@ -1,0 +1,397 @@
+# EU5 tracks each opener separately. The other seven pools partition the remaining 21 paintings.
+
+loading_screen_scene_bronze_1 = {
+	ecs_illustration_image = { list = "bronze_start_1" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_2 = {
+	ecs_illustration_image = { list = "bronze_start_2" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_3 = {
+	ecs_illustration_image = { list = "bronze_start_3" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_4 = {
+	ecs_illustration_image = { list = "bronze_start_4" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_5 = {
+	ecs_illustration_image = { list = "bronze_start_5" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_6 = {
+	ecs_illustration_image = { list = "bronze_start_6" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_7 = {
+	ecs_illustration_image = { list = "bronze_start_7" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_8 = {
+	ecs_illustration_image = { list = "bronze_start_8" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_9 = {
+	ecs_illustration_image = { list = "bronze_start_9" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_10 = {
+	ecs_illustration_image = { list = "bronze_start_10" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_11 = {
+	ecs_illustration_image = { list = "bronze_start_11" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_12 = {
+	ecs_illustration_image = { list = "bronze_start_12" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_13 = {
+	ecs_illustration_image = { list = "bronze_start_13" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_14 = {
+	ecs_illustration_image = { list = "bronze_start_14" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_15 = {
+	ecs_illustration_image = { list = "bronze_start_15" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_16 = {
+	ecs_illustration_image = { list = "bronze_start_16" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_15" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_9" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_17" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_17 = {
+	ecs_illustration_image = { list = "bronze_start_17" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_13" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_22" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_18 = {
+	ecs_illustration_image = { list = "bronze_start_18" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_19 = {
+	ecs_illustration_image = { list = "bronze_start_19" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_5" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_8" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_10" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_11" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_16" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_20 = {
+	ecs_illustration_image = { list = "bronze_start_20" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_2" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_21 = {
+	ecs_illustration_image = { list = "bronze_start_21" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_7" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_19" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_1" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_18" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}
+
+loading_screen_scene_bronze_22 = {
+	ecs_illustration_image = { list = "bronze_start_22" pdxmesh = "layer_1_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_3" pdxmesh = "layer_2_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_4" pdxmesh = "layer_3_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_12" pdxmesh = "layer_4_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_20" pdxmesh = "layer_5_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_6" pdxmesh = "layer_6_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_14" pdxmesh = "layer_7_mesh" name = "illustration_override_anims" }
+	ecs_illustration_image = { list = "bronze_pool_21" pdxmesh = "layer_8_mesh" name = "illustration_override_anims" }
+	gfx_environment_file = "gfx/illustrations/environment2.txt"
+	camera = {
+		camera_near_far = { 0.11 100000 }
+		camera_fov_y_degrees = 37.5
+		camera_position = { 0 0 -125 }
+		camera_look_at = { 0 0 1000 }
+	}
+}

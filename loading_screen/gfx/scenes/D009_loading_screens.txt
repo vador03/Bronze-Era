@@ -1,0 +1,1 @@
+# Bronze Era uses only the scenes in 00_loading_screens.txt.
