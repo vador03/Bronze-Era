@@ -3,7 +3,7 @@
 ba_italian_civic_traditions = {
 	age = age_5_absolutism
 	icon = fortified_towns
-	potential = { OR = { culture = culture:latin culture = culture:etruscan } }
+	potential = { culture = culture:latin }
 	unlock_building = ba_roman_castrum
 	unlock_building = ba_roman_castellum
 	unlock_building = ba_roman_forum
@@ -16,6 +16,12 @@ ba_italian_civic_traditions = {
 	unlock_building = ba_roman_schola
 	unlock_building = ba_roman_curia
 	unlock_building = ba_roman_moneta
+}
+
+ba_etruscan_civic_traditions = {
+	age = age_5_absolutism
+	icon = fortified_towns
+	potential = { culture = culture:etruscan }
 	unlock_building = ba_etruscan_castrum
 	unlock_building = ba_etruscan_castellum
 	unlock_building = ba_etruscan_forum
@@ -33,7 +39,7 @@ ba_italian_civic_traditions = {
 ba_italian_urbanism = {
 	age = age_6_revolutions
 	icon = renaissance_development
-	potential = { OR = { culture = culture:latin culture = culture:etruscan } }
+	potential = { culture = culture:latin }
 	unlock_building = ba_roman_praetorium
 	unlock_building = ba_roman_thermae
 	unlock_building = ba_roman_aquaeductus
@@ -43,6 +49,12 @@ ba_italian_urbanism = {
 	unlock_building = ba_roman_bibliotheca
 	unlock_building = ba_roman_tabularium
 	unlock_building = ba_roman_portorium
+}
+
+ba_etruscan_urbanism = {
+	age = age_6_revolutions
+	icon = renaissance_development
+	potential = { culture = culture:etruscan }
 	unlock_building = ba_etruscan_praetorium
 	unlock_building = ba_etruscan_thermae
 	unlock_building = ba_etruscan_aquaeductus
