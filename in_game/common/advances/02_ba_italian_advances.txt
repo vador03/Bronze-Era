@@ -68,7 +68,7 @@ ba_etruscan_urbanism = {
 
 ba_colosseum_advance = {
 	age = age_6_revolutions
-	icon = renaissance_development
+	icon = ba_colosseum
 	requires = ba_italian_urbanism
 	potential = { culture = culture:latin }
 	unlock_building = ba_colosseum
